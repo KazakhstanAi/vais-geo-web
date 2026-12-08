@@ -1,0 +1,32 @@
+# Manual staging deployment to <name>.workers.dev. No custom domain, no DNS changes.
+# Requires the GitHub Environment "staging" with secrets CLOUDFLARE_API_TOKEN (scoped:
+# Workers Scripts edit) and CLOUDFLARE_ACCOUNT_ID. Production deployment is intentionally
+# not automated until explicitly approved (docs/DEPLOYMENT.md).
+name: Deploy staging
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: staging
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck && npm test
+      - run: npx vite build
+        env:
+          CLOUDFLARE_ENV: staging
+          VITE_APP_VERSION: ${{ github.sha }}
+      - run: npx wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

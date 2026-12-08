@@ -1,0 +1,41 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Production worker. Deploying this attaches the custom domain geo.vaislabs.com
+  // (Cloudflare creates the DNS record). Production deploys require explicit approval
+  // and run only through the protected "production" GitHub Environment.
+  "name": "vais-geo-web",
+  "main": "./worker/index.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["global_fetch_strictly_public"],
+  "workers_dev": false,
+  "routes": [{ "pattern": "geo.vaislabs.com", "custom_domain": true }],
+  "assets": {
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*", "/tiles/*"],
+  },
+  "observability": { "enabled": true },
+  "vars": {
+    "APP_ENV": "production",
+    // Empty until the Engine API exists. While empty, /api and /tiles answer 503 and the
+    // frontend runs on its built-in demonstration adapter.
+    "API_ORIGIN": "",
+    "TILES_ORIGIN": "",
+    "ACCESS_TEAM_DOMAIN": "",
+    "ACCESS_AUD": "",
+  },
+  "env": {
+    // Staging: workers.dev only, no custom domain, no DNS changes.
+    "staging": {
+      "name": "vais-geo-web-staging",
+      "workers_dev": true,
+      "routes": [],
+      "vars": {
+        "APP_ENV": "staging",
+        "API_ORIGIN": "",
+        "TILES_ORIGIN": "",
+        "ACCESS_TEAM_DOMAIN": "",
+        "ACCESS_AUD": "",
+      },
+    },
+  },
+}

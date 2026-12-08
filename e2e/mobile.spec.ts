@@ -1,0 +1,30 @@
+import { expect, test } from "@playwright/test";
+
+test.beforeEach(async ({ page }) => {
+  await page.addInitScript(() =>
+    localStorage.setItem(
+      "vais-geo-prefs",
+      JSON.stringify({ state: { locale: "en", theme: "dark", coordFormat: "decimal", basemap: "none" }, version: 1 }),
+    ),
+  );
+});
+
+test("mobile: overview readable and navigation reachable via menu", async ({ page }) => {
+  await page.goto("/app/overview");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Monitoring overview");
+  const nav = page.getByRole("navigation", { name: "Workspace" });
+  await expect(nav).toBeHidden();
+  await page.getByRole("button", { name: "Menu" }).click();
+  await expect(nav).toBeVisible();
+  await nav.getByRole("link", { name: "Geo Explorer" }).click();
+  await expect(page).toHaveURL(/\/app\/explorer/);
+  await expect(page.getByRole("region", { name: "Interactive map" })).toBeVisible();
+});
+
+test("mobile: no horizontal overflow on landing", async ({ page }) => {
+  await page.goto("/");
+  const overflow = await page.evaluate(
+    () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+  );
+  expect(overflow).toBeLessThanOrEqual(1);
+});

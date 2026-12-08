@@ -1,0 +1,3 @@
+# Worker secrets for local development (copy to .dev.vars). Never commit real values.
+ORIGIN_CLIENT_ID=
+ORIGIN_CLIENT_SECRET=
