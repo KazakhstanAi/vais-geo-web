@@ -91,7 +91,10 @@ export default function Explorer() {
   const [expanded, setExpanded] = useState(false);
   const [split, setSplit] = useState(50);
   const [info, setInfo] = useState<LayerKind | null>(null);
-  const [legendCollapsed, setLegendCollapsed] = useState(false);
+  // collapsed by default on narrow screens so the legend does not cover the map
+  const [legendCollapsed, setLegendCollapsed] = useState(
+    () => typeof matchMedia !== "undefined" && matchMedia("(max-width: 900px)").matches,
+  );
   const mapA = useRef<MLMap | null>(null);
   const mapB = useRef<MLMap | null>(null);
   const mapWrap = useRef<HTMLDivElement>(null);

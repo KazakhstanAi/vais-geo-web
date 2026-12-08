@@ -1177,3 +1177,16 @@ table.data a {
 .refs li {
   margin-bottom: 6px;
 }
+
+@media (max-width: 900px) {
+  /* keep month labels legible on narrow timelines */
+  .tl-axis span:not(:nth-child(3n + 1)) {
+    display: none;
+  }
+  .legend-stack {
+    width: min(250px, calc(100% - 20px));
+  }
+  .banner {
+    font-size: 11px;
+  }
+}
