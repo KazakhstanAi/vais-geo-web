@@ -73,4 +73,4 @@ tests/          Vitest suites       e2e/   Playwright suites       docs/   plan 
 
 ## Documentation
 
-Planning package: [docs/](docs/) — start with [Discovery](docs/DISCOVERY.md) and [Implementation notes](docs/IMPLEMENTATION_NOTES.md) (decisions, deviations, tests, infrastructure requirements, blockers).
+Screenshots of every page and feature: [docs/screenshots](docs/screenshots/README.md). Planning package: [docs/](docs/) — start with [Discovery](docs/DISCOVERY.md) and [Implementation notes](docs/IMPLEMENTATION_NOTES.md) (decisions, deviations, tests, infrastructure requirements, blockers).
