@@ -5,6 +5,7 @@ const ROUTES: [string, RegExp][] = [
   ["/", /Satellite monitoring/],
   ["/research", /Research & methodology/],
   ["/app/overview", /Monitoring overview/],
+  ["/app/sites/varvara-tsf-2/quality", /Varvara TSF-2/],
   ["/app/sites/demo-tsf-a", /Demo TSF A/],
   ["/app/sites/demo-tsf-a/quality", /Demo TSF A/],
   ["/app/sites/altyntau", /Altyntau/],
@@ -81,11 +82,48 @@ test("explorer: select object, layers, legend, timeline, inspection", async ({ p
   expect(errors).toEqual([]);
 });
 
-test("real research sites show no measurements", async ({ page }) => {
+test("real research sites show a readiness checklist, never measurements", async ({ page }) => {
   await page.goto("/app/sites/altyntau");
-  await expect(page.getByText("No verified location").first()).toBeVisible();
-  await expect(page.getByText("No measurements are available for this object.")).toBeVisible();
+  await expect(page.getByText("No map for this object")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Data readiness" })).toBeVisible();
+  await expect(page.getByText("Processed InSAR products")).toBeVisible();
+  await expect(page.locator(".readiness .mark-ok")).toHaveCount(0);
   await expect(page.locator(".chart")).toHaveCount(0);
+  await page.goto("/app/sites/varvara-tsf-1/deformation");
+  await expect(page.getByRole("heading", { name: "Data readiness" })).toBeVisible();
+  await expect(page.locator(".chart")).toHaveCount(0);
+});
+
+test("landing shows authentic Sentinel-2 imagery with attribution and labelled demo products", async ({ page }) => {
+  await page.goto("/");
+  const hero = page.locator(".hero-sat img");
+  await expect(hero).toHaveAttribute("src", "/images/s2-ekibastuz-20250704.webp");
+  expect(await hero.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBe(1600);
+  await expect(page.locator(".hero-sat figcaption")).toContainText("Contains modified Copernicus Sentinel data 2025");
+  await expect(page.locator(".product-strip .demo-badge")).toHaveCount(2);
+});
+
+test("explorer side panels collapse, reopen and resize", async ({ page }) => {
+  await page.goto("/app/explorer?site=demo-tsf-a");
+  const left = page.getByRole("complementary", { name: "Objects and layers" });
+  await expect(left).toBeVisible();
+  const before = (await left.boundingBox())!.width;
+  const sep = page.getByRole("separator", { name: "Resize panel" }).first();
+  await sep.focus();
+  await page.keyboard.press("Shift+ArrowRight");
+  await expect.poll(async () => (await left.boundingBox())!.width).toBeGreaterThan(before + 40);
+  await left.getByRole("button", { name: "Collapse panel" }).click();
+  await expect(left).toBeHidden();
+  await page.getByRole("button", { name: "Objects and layers" }).click();
+  await expect(left).toBeVisible();
+});
+
+test("charts offer an accessible table view", async ({ page }) => {
+  await page.goto("/app/sites/demo-tsf-a/deformation");
+  await page.getByRole("button", { name: "Table" }).first().click();
+  const table = page.locator(".chart-table table").first();
+  await expect(table).toBeVisible();
+  await expect(table).toContainText("No valid observation");
 });
 
 test("review: note and decision are recorded in the audit trail (demo, local only)", async ({ page }) => {

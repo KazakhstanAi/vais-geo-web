@@ -1,0 +1,29 @@
+{
+  "note": "Authentic Sentinel-2 imagery used as illustration on the public landing page. No measurements, analytics or anomaly results are derived from or overlaid on these images.",
+  "licence": "Copernicus Sentinel Data Terms and Conditions (free, full and open; attribution required)",
+  "licence_url": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+  "attribution": "Contains modified Copernicus Sentinel data 2025",
+  "source_catalogue": "Earth Search by Element 84 (STAC), collection sentinel-2-l2a",
+  "source_item": "S2B_43UET_20250704_0_L2A",
+  "source_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/U/ET/2025/7/S2B_43UET_20250704_0_L2A/TCI.tif",
+  "acquired": "2025-07-04",
+  "cloud_cover_pct": 0.04,
+  "product": "Sentinel-2 L2A true-colour image (TCI, bands B4/B3/B2)",
+  "region": "Ekibastuz area, Pavlodar Region, Kazakhstan",
+  "processing": "Window crop in native CRS (EPSG:32643) at native 10 m pixel size, no resampling to finer resolution, no colour enhancement, WebP quality 82",
+  "files": {
+    "s2-ekibastuz-20250704.webp": {
+      "centre_lonlat": [75.392, 51.8],
+      "extent_km": [16, 10],
+      "pixels": [1600, 1000],
+      "pixel_m": 10
+    },
+    "s2-ekibastuz-20250704-detail.webp": {
+      "centre_lonlat": [75.356, 51.783],
+      "extent_km": [7.2, 5.4],
+      "pixels": [720, 540],
+      "pixel_m": 10
+    }
+  },
+  "created": "2026-12-08"
+}

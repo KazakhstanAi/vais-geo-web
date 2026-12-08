@@ -94,3 +94,21 @@ The public landing currently loads ~170 KB gz of JS, above the plan's 80 KB budg
 | B4 | Data-residency decision for pilot customers | Blocks storing private industrial data |
 | B5 | Brand sign-off for proposed tokens (dark GeoAI text tint `#e3866b`, light surfaces, status colours) | Visual only |
 | — | Backlog: prerender public pages, pilot form, ESLint, exact Crameri LUTs, AOI drawing/import, server-side review API, Kazakh translation | — |
+
+## 7. UI/UX refinement pass (2026-12-08)
+
+Skills used (installed globally after reading them): `frontend-design` (Anthropic), `web-design-guidelines` (Vercel), `accessibility` (Addy Osmani), `maplibre-cartography` (MapLibre), plus the built-in `dataviz` skill.
+
+| Area | Change |
+| --- | --- |
+| Landing imagery | Authentic Sentinel-2 L2A true-colour crops (S2B_43UET_20250704, Ekibastuz area) at native 10 m, no upsampling or colour enhancement; licence, source and hashes in `public/images/PROVENANCE.json`; attribution in caption and footer; no measurements overlaid |
+| Hierarchy & contrast | New proposed tokens `--surface-head`, `--row-alt`, `--line-strong`, `--muted-2` (dark and light); panel header bands, outlines, zebra tables |
+| Typography | Sentence-case section labels (no tracked all-caps), larger Explorer list/legend/secondary text |
+| Overview | Observation activity (S1/S2 small multiples, usable vs not usable per week) and Coverage summary; attention tiles; responsive table |
+| Charts | 2 px lines, ringed markers, crosshair, zero/reference line, legend only for ≥ 2 series, chart/table toggle on every chart |
+| GIS panels | Resizable (pointer and keyboard, `role="separator"`) and collapsible side panels, persisted in preferences; immediate layer toggles (local state mirrored to URL) |
+| Empty states | Data readiness checklist for registry sites (derived from registry fields only) and an explicit no-map placeholder |
+| Russian layouts | Wrapping badges, tile labels and column headers; two-line recent list; wider navigation |
+| Mobile | Bottom tab bar, map-first Explorer, collapsed legend, bottom-sheet inspection, labelled-block tables |
+
+Tests after the pass: 41/41 unit, 38/38 E2E (6 new: readiness, landing imagery and attribution, panel collapse/resize, chart table view, mobile tab bar, mobile table overflow), axe WCAG 2.2 AA clean in both themes. Before/after: [docs/screenshots/BEFORE_AFTER.md](screenshots/BEFORE_AFTER.md).

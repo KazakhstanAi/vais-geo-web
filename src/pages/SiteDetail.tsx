@@ -1,4 +1,4 @@
-import { Download, Map as MapIcon } from "lucide-react";
+import { CheckCircle2, CircleDashed, CircleDot, Download, Map as MapIcon } from "lucide-react";
 import { Link, NavLink, useParams } from "react-router";
 import type { SiteDetail as Site } from "../api/contracts";
 import {
@@ -97,15 +97,72 @@ export default function SiteDetail() {
       {active === "deformation" && <DeformationTab s={s} />}
       {active === "optical" && <OpticalTab s={s} />}
       {active === "quality" && <QualityTab s={s} />}
-      {active === "anomalies" && (s.is_synthetic ? <FlagsTable siteId={s.id} /> : <NoMeasurements />)}
+      {active === "anomalies" && (s.is_synthetic ? <FlagsTable siteId={s.id} /> : <NoMeasurements s={s} />)}
       {active === "provenance" && <ProvenanceTab s={s} />}
-      {active === "reports" && (s.is_synthetic ? <ReportsTable siteId={s.id} /> : <NoMeasurements />)}
+      {active === "reports" && (s.is_synthetic ? <ReportsTable siteId={s.id} /> : <NoMeasurements s={s} />)}
     </div>
   );
 }
 
-function NoMeasurements() {
+/** Registry-derived readiness checklist. Never implies results; only shows what is verified. */
+function Readiness({ s }: { s: Site }) {
   const t = useT();
+  const loc = s.location;
+  const hasBoundary = s.geometries.some(
+    (g) => (g.role === "facility_boundary" || g.role === "analysis_aoi") && g.verification === "verified",
+  );
+  const processed = (s.valid_observations ?? 0) > 0;
+  const gates: { label: string; done: boolean; partial?: boolean; detail?: string }[] = [
+    {
+      label: t.site.gateLocation,
+      done: loc?.verification === "verified",
+      partial: loc?.verification === "provisional",
+      detail: loc
+        ? loc.verification === "provisional"
+          ? t.site.gateLocationProvisional
+          : undefined
+        : t.site.geometryNone,
+    },
+    { label: t.site.gateBoundary, done: hasBoundary },
+    { label: t.site.gateCoverage, done: processed, detail: processed ? undefined : t.site.gatePublishedByEngine },
+    { label: t.site.gateProducts, done: processed, detail: processed ? undefined : t.site.gatePublishedByEngine },
+    { label: t.site.gateSeries, done: processed && (s.valid_observations ?? 0) >= 15 },
+  ];
+  return (
+    <Panel title={t.site.readinessTitle}>
+      <p className="small muted" style={{ marginBottom: 12 }}>
+        {t.site.readinessIntro}
+      </p>
+      <ul className="readiness">
+        {gates.map((g) => (
+          <li key={g.label}>
+            {g.done ? (
+              <CheckCircle2 size={18} className="mark-ok" aria-label={t.site.gateDone} />
+            ) : g.partial ? (
+              <CircleDot size={18} className="mark-no" aria-label={t.verification.provisional} />
+            ) : (
+              <CircleDashed size={18} className="mark-no" aria-label={t.site.gateOpen} />
+            )}
+            <span>
+              {g.label}{" "}
+              <span className="small muted">
+                — {g.done ? t.site.gateDone : g.partial ? t.verification.provisional : t.site.gateOpen}
+              </span>
+            </span>
+            {g.detail && <span className="detail">{g.detail}</span>}
+          </li>
+        ))}
+      </ul>
+      <p className="small" style={{ marginTop: 12 }}>
+        <Link to="/app/research">{t.site.methodLink}</Link>
+      </p>
+    </Panel>
+  );
+}
+
+function NoMeasurements({ s }: { s?: Site }) {
+  const t = useT();
+  if (s && !s.is_synthetic) return <Readiness s={s} />;
   return (
     <EmptyState title={t.site.noMeasurements}>
       <span>{t.site.noMeasurementsHint}</span>
@@ -131,6 +188,14 @@ function OverviewTab({ s, status }: { s: Site; status: Site["status"] }) {
           </p>
           {s.status_reason && <p className="small muted">{t.status.reason[s.status_reason] ?? s.status_reason}</p>}
         </Panel>
+        {!center && (
+          <div className="empty-figure" role="img" aria-label={t.site.noMapTitle}>
+            <div className="stack" style={{ justifyItems: "center", maxWidth: 420 }}>
+              <strong style={{ color: "var(--fg)" }}>{t.site.noMapTitle}</strong>
+              <span className="small">{t.site.noMapText}</span>
+            </div>
+          </div>
+        )}
         {center && (
           <div className="panel" style={{ position: "relative", height: 340, overflow: "hidden" }}>
             <MapView
@@ -166,7 +231,7 @@ function OverviewTab({ s, status }: { s: Site; status: Site["status"] }) {
             )}
           </Panel>
         ) : (
-          <NoMeasurements />
+          <NoMeasurements s={s} />
         )}
       </div>
       <div className="stack">
@@ -242,7 +307,7 @@ function DeformationTab({ s }: { s: Site }) {
   const layers = useLayers(s.is_synthetic ? s.id : null, null);
   const series = useTimeSeries(s.is_synthetic ? s.id : null, "los_displacement");
   const flags = useAnomalies(s.is_synthetic ? s.id : null);
-  if (!s.is_synthetic) return <NoMeasurements />;
+  if (!s.is_synthetic) return <NoMeasurements s={s} />;
   const vel = layers.data?.find((l) => l.kind === "insar.los_velocity");
   if (layers.data && !vel)
     return (
@@ -297,7 +362,7 @@ function OpticalTab({ s }: { s: Site }) {
   const t = useT();
   const water = useTimeSeries(s.is_synthetic ? s.id : null, "water_area");
   const ndvi = useTimeSeries(s.is_synthetic ? s.id : null, "ndvi_mean");
-  if (!s.is_synthetic) return <NoMeasurements />;
+  if (!s.is_synthetic) return <NoMeasurements s={s} />;
   return (
     <div className="grid-2">
       <Panel title={t.optical.water}>
@@ -381,7 +446,7 @@ function ProvenanceTab({ s }: { s: Site }) {
   const jobs = useJobs(s.id);
   const layers = useLayers(s.is_synthetic ? s.id : null, null);
   const reports = useReports(s.id);
-  if (!s.is_synthetic) return <NoMeasurements />;
+  if (!s.is_synthetic) return <NoMeasurements s={s} />;
   return (
     <div className="stack">
       <Panel title={t.site.runs}>

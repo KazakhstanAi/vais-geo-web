@@ -1,5 +1,16 @@
 import type { Map as MLMap } from "maplibre-gl";
-import { ChevronDown, ChevronUp, Columns2, Download, Info, X } from "lucide-react";
+import {
+  ChevronDown,
+  ChevronUp,
+  Columns2,
+  Download,
+  Info,
+  PanelLeftClose,
+  PanelLeftOpen,
+  PanelRightClose,
+  PanelRightOpen,
+  X,
+} from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router";
 import { getApi } from "../api/client";
@@ -18,6 +29,7 @@ import {
   SyntheticChip,
 } from "../components/data";
 import { useFormat } from "../components/format";
+import { PanelResize } from "../components/PanelResize";
 import { Timeline } from "../components/Timeline";
 import { useLocalized, useT } from "../i18n";
 import { daysBetween, parseISO } from "../lib/dates";
@@ -58,12 +70,17 @@ export default function Explorer() {
   const coordFormat = usePrefs((s) => s.coordFormat);
   const basemap = usePrefs((s) => s.basemap);
   const setBasemap = usePrefs((s) => s.setBasemap);
+  const panels = usePrefs((s) => s.panels);
+  const setPanels = usePrefs((s) => s.setPanels);
   const navigate = useNavigate();
   const [params, setParams] = useSearchParams();
   const siteId = params.get("site");
   const date = params.get("t");
   const cmp = params.get("cmp") as LayerKind | null;
-  const layerState = useMemo(() => parseLayers(params.get("layers") ?? DEFAULT_LAYERS), [params]);
+  const layersParam = params.get("layers") ?? DEFAULT_LAYERS;
+  // Local mirror so toggles respond immediately; the URL (shareable state) follows in a transition.
+  const [layerState, setLayerState] = useState(() => parseLayers(layersParam));
+  useEffect(() => setLayerState(parseLayers(layersParam)), [layersParam]);
   const pt = params.get("pt")?.split(",").map(Number) as [number, number] | undefined;
   const point: [number, number] | null = pt && pt.length === 2 && pt.every(Number.isFinite) ? pt : null;
 
@@ -152,7 +169,9 @@ export default function Explorer() {
 
   const setLayer = (kind: LayerKind, patch: Partial<LayerUiState>) => {
     const cur = layerState[kind] ?? { visible: false, opacity: 1 };
-    update({ layers: serializeLayers({ ...layerState, [kind]: { ...cur, ...patch } }) });
+    const next = { ...layerState, [kind]: { ...cur, ...patch } };
+    setLayerState(next);
+    update({ layers: serializeLayers(next) });
   };
 
   const onMapClick = async (lngLat: [number, number]) => {
@@ -201,9 +220,25 @@ export default function Explorer() {
   );
 
   return (
-    <div className={`explorer${selected ? "" : " no-right"}`}>
+    <div
+      className={`explorer${selected ? "" : " no-right"}${panels.leftCollapsed ? " left-collapsed" : ""}${panels.rightCollapsed ? " right-collapsed" : ""}`}
+      style={{ "--left-w": `${panels.leftW}px`, "--right-w": `${panels.rightW}px` } as React.CSSProperties}
+    >
       {/* ------------------------------------------------ left panel */}
-      <aside className="ex-left" aria-label={`${t.explorer.objects} / ${t.explorer.layers}`}>
+      <aside id="ex-left" className="ex-left" aria-label={t.explorer.panelLeft}>
+        <div className="ex-head">
+          <h3>{t.explorer.panelLeft}</h3>
+          <button
+            className="icon-btn collapse-btn"
+            aria-label={t.explorer.collapsePanel}
+            aria-controls="ex-left"
+            aria-expanded="true"
+            title={t.explorer.collapsePanel}
+            onClick={() => setPanels({ leftCollapsed: true })}
+          >
+            <PanelLeftClose size={16} />
+          </button>
+        </div>
         <section className="ex-section">
           <h3>{t.explorer.objects}</h3>
           <input
@@ -244,9 +279,7 @@ export default function Explorer() {
             if (!inGroup.length) return null;
             return (
               <div key={g}>
-                <div className="small muted" style={{ margin: "6px 0 2px" }}>
-                  {t.layer.group[g]}
-                </div>
+                <div className="layer-group-title">{t.layer.group[g]}</div>
                 {inGroup.map((d) => {
                   const st = layerState[d.kind];
                   return (
@@ -314,10 +347,33 @@ export default function Explorer() {
           </label>
           {selected?.is_synthetic && <p className="small muted">{t.explorer.extentNote}</p>}
         </section>
+        <PanelResize side="left" label={t.explorer.resizePanel} />
       </aside>
 
       {/* ------------------------------------------------ map */}
       <div className="ex-map" ref={mapWrap}>
+        {panels.leftCollapsed && (
+          <button
+            className="btn btn-sm panel-reopen map-overlay"
+            style={{ left: 10 }}
+            aria-controls="ex-left"
+            aria-expanded="false"
+            onClick={() => setPanels({ leftCollapsed: false })}
+          >
+            <PanelLeftOpen size={14} /> {t.explorer.panelLeft}
+          </button>
+        )}
+        {selected && panels.rightCollapsed && (
+          <button
+            className="btn btn-sm panel-reopen map-overlay"
+            style={{ right: 56 }}
+            aria-controls="ex-right"
+            aria-expanded="false"
+            onClick={() => setPanels({ rightCollapsed: false })}
+          >
+            <PanelRightOpen size={14} /> {t.explorer.panelRight}
+          </button>
+        )}
         <MapView
           ariaLabel={t.explorer.mapLabel}
           sites={allSites}
@@ -369,7 +425,7 @@ export default function Explorer() {
             aria-pressed={!!cmp}
             onClick={() => update({ cmp: cmp ? null : (descs.find((d) => d.kind === "s2.truecolor")?.kind ?? null) })}
           >
-            <Columns2 size={14} /> {t.explorer.compare}
+            <Columns2 size={14} /> <span className="label-text">{t.explorer.compare}</span>
           </button>
           {cmp && (
             <select
@@ -487,10 +543,22 @@ export default function Explorer() {
 
       {/* ------------------------------------------------ right panel */}
       {selected && (
-        <aside className="ex-right" aria-label={name(selected.name)}>
+        <aside id="ex-right" className="ex-right" aria-label={name(selected.name)}>
+          <PanelResize side="right" label={t.explorer.resizePanel} />
           <section className="ex-section">
-            <div className="row" style={{ justifyContent: "space-between" }}>
+            <div className="row" style={{ justifyContent: "space-between", flexWrap: "nowrap" }}>
               <h2>{name(selected.name)}</h2>
+              <span style={{ flex: 1 }} />
+              <button
+                className="icon-btn collapse-btn"
+                aria-label={t.explorer.collapsePanel}
+                aria-controls="ex-right"
+                aria-expanded="true"
+                title={t.explorer.collapsePanel}
+                onClick={() => setPanels({ rightCollapsed: true })}
+              >
+                <PanelRightClose size={16} />
+              </button>
               <button
                 className="icon-btn"
                 aria-label={t.common.close}

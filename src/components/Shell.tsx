@@ -166,6 +166,25 @@ export function AppShell() {
       <main id="main" className={`main${full ? " full" : ""}`} tabIndex={-1}>
         <Outlet />
       </main>
+      <nav className="tabbar" aria-label={t.common.mobileNav}>
+        <NavLink to="/app/overview">
+          <LayoutDashboard size={18} aria-hidden />
+          {t.nav.overview}
+        </NavLink>
+        <NavLink to="/app/explorer">
+          <MapIcon size={18} aria-hidden />
+          {t.nav.explorerShort}
+        </NavLink>
+        <NavLink to="/app/review">
+          <Flag size={18} aria-hidden />
+          {t.nav.reviewShort}
+          {openFlags > 0 && <span className="sr-only">({openFlags})</span>}
+        </NavLink>
+        <button type="button" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
+          <Menu size={18} aria-hidden />
+          {t.common.menu}
+        </button>
+      </nav>
     </div>
   );
 }

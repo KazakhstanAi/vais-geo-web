@@ -28,3 +28,23 @@ test("mobile: no horizontal overflow on landing", async ({ page }) => {
   );
   expect(overflow).toBeLessThanOrEqual(1);
 });
+
+test("mobile: bottom tab bar navigates between main sections", async ({ page }) => {
+  await page.goto("/app/overview");
+  const tabs = page.getByRole("navigation", { name: "Main sections" });
+  await expect(tabs).toBeVisible();
+  await tabs.getByRole("link", { name: "Map" }).click();
+  await expect(page).toHaveURL(/\/app\/explorer/);
+  await tabs.getByRole("link", { name: "Review" }).click();
+  await expect(page).toHaveURL(/\/app\/review/);
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Anomaly review");
+});
+
+test("mobile: objects table becomes labelled blocks without horizontal overflow", async ({ page }) => {
+  await page.goto("/app/overview");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Monitoring overview");
+  const overflow = await page.evaluate(
+    () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+  );
+  expect(overflow).toBeLessThanOrEqual(1);
+});

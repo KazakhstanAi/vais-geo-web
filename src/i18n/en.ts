@@ -52,6 +52,7 @@ export const en = {
     theme: "Theme",
     language: "Language",
     menu: "Menu",
+    mobileNav: "Main sections",
   },
   nav: {
     home: "Product",
@@ -69,6 +70,8 @@ export const en = {
     groupAnalyse: "Analyse",
     groupData: "Data",
     openPlatform: "Open demo workspace",
+    explorerShort: "Map",
+    reviewShort: "Review",
   },
   status: {
     label: {
@@ -243,6 +246,10 @@ export const en = {
     mapLabel: "Interactive map",
     exportPng: "Export view (PNG)",
     legend: "Legend",
+    panelLeft: "Objects and layers",
+    panelRight: "Object summary",
+    collapsePanel: "Collapse panel",
+    resizePanel: "Resize panel",
   },
   overview: {
     title: "Monitoring overview",
@@ -260,6 +267,20 @@ export const en = {
     recent: "Recent acquisitions",
     coverageCalendar: "Valid Sentinel-1 observations per month",
     map: "Locations",
+    activityTitle: "Observation activity",
+    activitySub:
+      "Acquisitions per week over the last 26 weeks, all objects. Usable: processed with coherence above threshold (Sentinel-1) or cloud cover ≤ 40 % (Sentinel-2).",
+    usable: "Usable",
+    notUsable: "Not usable",
+    s1Title: "Sentinel-1 (radar)",
+    s2Title: "Sentinel-2 (optical)",
+    coverageTitle: "Coverage summary",
+    coverageSub: "Last 90 days per object. Registry sites have no processed products yet.",
+    colUsableS1: "Usable S1, 90 d",
+    colCoherence: "Mean coherence",
+    colLastS2: "Last usable S2",
+    notProcessed: "not processed",
+    attention: "Needs attention",
     registryNote:
       "Research sites from the site registry are listed without measurements until the research engine publishes verified products.",
   },
@@ -294,6 +315,22 @@ export const en = {
     orbit: "Orbit",
     sensors: "Sensors",
     flags: "Anomaly flags",
+    readinessTitle: "Data readiness",
+    readinessIntro:
+      "Measurements are published only after each step below is complete. This record shows what is verified today.",
+    gateLocation: "Verified location",
+    gateBoundary: "Verified facility boundary and analysis area",
+    gateCoverage: "Sentinel-1 coverage and coherence audit",
+    gateProducts: "Processed InSAR products",
+    gateSeries: "Quality-controlled time series",
+    gateDone: "Complete",
+    gateOpen: "Not yet available",
+    gateLocationProvisional: "Operator-disclosed point; not a surveyed boundary",
+    gatePublishedByEngine: "Published by the research engine when available",
+    noMapTitle: "No map for this object",
+    noMapText:
+      "There is no verified location, so nothing is drawn. Locations are added only from documented, reviewed sources.",
+    methodLink: "How sites are verified",
   },
   charts: {
     displacement: "LOS displacement (mm)",
@@ -308,6 +345,9 @@ export const en = {
     count: "Count",
     windowA: "A",
     windowB: "B",
+    view: "Chart view",
+    chart: "Chart",
+    table: "Table",
   },
   deformation: {
     title: "Deformation analytics",
@@ -526,9 +566,24 @@ export const en = {
     pilotText:
       "We are looking for industrial and research partners to evaluate satellite screening on real sites with independent ground data.",
     pilotContact: "Contact VAIS Labs",
+    heroAlt:
+      "Sentinel-2 true-colour image of a mining and industrial landscape near Ekibastuz, Kazakhstan, 4 July 2025: terraced mining earthworks, a lake, a highway and rail lines in the steppe.",
+    heroCaption:
+      "Sentinel-2 L2A true colour, 4 July 2025, Ekibastuz area, Pavlodar Region. Native 10 m pixels. Illustration only: no measurements are shown on this image.",
+    heroScale: "≈ 16 × 10 km",
+    attribution: "Contains modified Copernicus Sentinel data 2025.",
+    stripTitle: "From imagery to screening products",
+    stripIntro:
+      "The first image is a real observation. The other two are synthetic examples of the products the platform displays once the research engine publishes verified data.",
+    stripReal: "Optical observation",
+    stripRealCap: "Sentinel-2, 4 July 2025, native 10 m. Real data.",
+    stripVel: "LOS velocity map",
+    stripVelCap: "Synthetic demonstration product. Hatched area: no valid measurement.",
+    stripCoh: "Coherence (measurement quality)",
+    stripCohCap: "Synthetic demonstration product. Low coherence means no reliable InSAR value.",
     footer: "VAIS GeoAI is a product of VAIS Labs.",
     dataSources:
-      "Contains modified Copernicus Sentinel data in research products. Basemap © OpenStreetMap contributors, OpenFreeMap.",
+      "Imagery: contains modified Copernicus Sentinel data 2025. Basemap © OpenStreetMap contributors, OpenFreeMap.",
   },
   notFound: { title: "Page not found", back: "Back to overview" },
 };
