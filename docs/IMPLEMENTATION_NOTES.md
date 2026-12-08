@@ -77,7 +77,7 @@ The public landing currently loads ~170 KB gz of JS, above the plan's 80 KB budg
 
 ## 5. Infrastructure requirements (need owner approval)
 
-1. **Staging deploy** to `vais-geo-web-staging.<account>.workers.dev`: create GitHub Environment `staging` with a scoped Cloudflare API token (Workers Scripts edit) and account ID, then run the manual workflow. No DNS change.
+1. **Staging** is live at `https://vais-geo-web-staging.matazixnet.workers.dev` (GitHub Environment `staging`, manual workflow *Deploy staging*). The token stored there should be limited to *Workers Scripts: Edit* on this account and rotated periodically.
 2. **Production** `geo.vaislabs.com`: deploying the production config creates the custom-domain DNS record and certificate. Requires explicit approval; no workflow is provided yet.
 3. **Cloudflare Access** (Zero Trust free tier) for private workspaces: team domain + application AUD → Worker vars.
 4. **Engine API origin** behind Cloudflare Tunnel (`geo-api.vaislabs.com` proposed) → `API_ORIGIN`; TiTiler origin → `TILES_ORIGIN`. Needs DNS-edit permission or dashboard action.
@@ -90,7 +90,7 @@ The public landing currently loads ~170 KB gz of JS, above the plan's 80 KB budg
 | --- | --- | --- |
 | B1 | No verified geometry for Altyntau; no reviewed polygons for Varvara | Real sites stay registry-only |
 | B2 | Engine API and processed products do not exist | Live mode untested against a real backend; contract is a proposal |
-| B3 | Staging token / GitHub repository secrets not configured | Staging not deployed yet |
+| B3 | ~~Staging token / secrets~~ — resolved 2026-12-08: staging deployed to `https://vais-geo-web-staging.matazixnet.workers.dev` (version `f07c61bf`) | — |
 | B4 | Data-residency decision for pilot customers | Blocks storing private industrial data |
 | B5 | Brand sign-off for proposed tokens (dark GeoAI text tint `#e3866b`, light surfaces, status colours) | Visual only |
 | — | Backlog: prerender public pages, pilot form, ESLint, exact Crameri LUTs, AOI drawing/import, server-side review API, Kazakh translation | — |
