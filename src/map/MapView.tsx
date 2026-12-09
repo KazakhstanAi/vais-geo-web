@@ -73,12 +73,31 @@ function cssVar(name: string): string {
   return getComputedStyle(document.documentElement).getPropertyValue(name).trim() || "#888";
 }
 
+type Corners = [[number, number], [number, number], [number, number], [number, number]];
+
+/** Generic georeferenced image (e.g. a decoded research COG rendered to a data URL). */
+export interface ImageOverlay {
+  id: string;
+  url: string;
+  coordinates: Corners;
+  opacity: number;
+  /** Nearest-neighbour resampling keeps scientific pixels unblended. */
+  nearest?: boolean;
+}
+
+/** Generic GeoJSON overlay; `layers` are MapLibre layer specs without `source`. */
+export interface VectorOverlay {
+  id: string;
+  data: GeoJSON.FeatureCollection;
+  layers: ({ id: string; type: string } & Record<string, unknown>)[];
+}
+
 export interface MapViewProps {
   sites: SiteSummary[];
   selectedSiteId: string | null;
   layers: LayerDescriptor[];
   layerState: Partial<Record<LayerKind, LayerUiState>>;
-  focus: { key: string; center: [number, number]; zoom: number } | null;
+  focus: { key: string; center: [number, number]; zoom: number; bounds?: [number, number, number, number] } | null;
   points?: [number, number][];
   interactive?: boolean;
   ariaLabel: string;
@@ -88,6 +107,10 @@ export interface MapViewProps {
   onCursor?: (lngLat: [number, number] | null) => void;
   onReady?: (map: MLMap | null) => void;
   fallback?: string;
+  overlays?: ImageOverlay[];
+  vectors?: VectorOverlay[];
+  /** Attribution text; read once when the map is created. */
+  attribution?: string;
 }
 
 export function MapView(props: MapViewProps) {
@@ -97,6 +120,8 @@ export function MapView(props: MapViewProps) {
   propsRef.current = props;
   const urls = useRef(new Map<string, string>());
   const styleReady = useRef(false);
+  const overlayIds = useRef(new Set<string>());
+  const vectorIds = useRef(new Set<string>());
   const [failed, setFailed] = useState(false);
   const basemap = usePrefs((s) => s.basemap);
   const themePref = usePrefs((s) => s.theme);
@@ -125,12 +150,17 @@ export function MapView(props: MapViewProps) {
     map.addControl(new NavigationControl({ showCompass: false }), "top-right");
     map.addControl(new ScaleControl({ unit: "metric" }), "bottom-right");
     map.addControl(
-      new AttributionControl({ compact: true, customAttribution: "VAIS GeoAI · synthetic demonstration layers" }),
+      new AttributionControl({
+        compact: true,
+        customAttribution: propsRef.current.attribution ?? "VAIS GeoAI · synthetic demonstration layers",
+      }),
       "bottom-right",
     );
     map.on("style.load", () => {
       styleReady.current = true;
       urls.current.clear();
+      overlayIds.current.clear();
+      vectorIds.current.clear();
       sync(map);
       // start with the attribution collapsed; it stays reachable via the (i) button
       map.getContainer().querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
@@ -198,6 +228,10 @@ export function MapView(props: MapViewProps) {
     const f = propsRef.current.focus;
     if (!map || !f) return;
     const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (f.bounds) {
+      map.fitBounds(f.bounds, { padding: 40, duration: reduced ? 0 : 900 });
+      return;
+    }
     map.flyTo({ center: f.center, zoom: f.zoom, duration: reduced ? 0 : 900 });
   }, [focusKey]);
 
@@ -270,6 +304,21 @@ export function MapView(props: MapViewProps) {
       if (want && d.validity && !hatch) hatch = d.validity;
     }
     ensureImageLayer("hatch", resolveUrl(hatch), hatch?.type === "image" ? hatch.coordinates : [], 1, true);
+
+    // generic image overlays (research mode)
+    const wantOverlays = new Set((p.overlays ?? []).map((o) => o.id));
+    for (const id of overlayIds.current) if (!wantOverlays.has(id)) ensureImageLayer(id, null, [], 1);
+    for (const o of p.overlays ?? []) ensureImageLayer(o.id, o.url, o.coordinates, o.opacity, o.nearest);
+    overlayIds.current = wantOverlays;
+
+    // generic vector overlays (research mode)
+    const wantVectors = new Set((p.vectors ?? []).map((v) => v.id));
+    for (const id of vectorIds.current) if (!wantVectors.has(id)) setGeo(map, id, null, () => {});
+    for (const v of p.vectors ?? [])
+      setGeo(map, v.id, v.data, () => {
+        for (const l of v.layers) map.addLayer({ ...l, source: `vais-src:${v.id}` } as never);
+      });
+    vectorIds.current = wantVectors;
 
     // vectors: AOIs
     const aoi = p.layers.find((l) => l.kind === "aoi.boundary");
@@ -439,6 +488,8 @@ export function MapView(props: MapViewProps) {
     for (const id of [
       ...RASTER_ORDER.map((k) => `vais:${k}`),
       "vais:hatch",
+      ...(p.overlays ?? []).map((o) => `vais:${o.id}`),
+      ...(p.vectors ?? []).flatMap((v) => v.layers.map((l) => l.id)),
       "vais:aoi-line",
       "vais:flags",
       "vais:points",

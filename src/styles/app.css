@@ -396,6 +396,12 @@ input[type="checkbox"] {
   .topbar .hide-sm {
     display: none;
   }
+  .topbar .show-sm {
+    display: inline;
+  }
+}
+.show-sm {
+  display: none;
 }
 
 /* ---------------------------------------------------------------- pages */
@@ -1724,4 +1730,174 @@ table.data th {
   white-space: normal;
   vertical-align: bottom;
   min-width: 4.5em;
+}
+
+/* ===================================================== experimental research mode (v0.2-alpha) */
+.chip-research {
+  color: var(--geo-text);
+  border-color: var(--geo);
+  border-width: 1.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.map-chip {
+  background: var(--surface);
+  line-height: 24px;
+}
+.mode-switch {
+  display: grid;
+  gap: 4px;
+}
+.mode-switch .seg {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.mode-switch .seg button {
+  padding: 6px 8px;
+  line-height: 1.25;
+}
+.mode-switch .seg button + button {
+  border-left: 1px solid var(--line);
+}
+.research-mode .mode-switch .seg button[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--geo) 22%, var(--surface));
+  color: var(--fg);
+}
+.research-banner {
+  display: grid;
+  gap: 6px;
+  border-left: 3px solid var(--geo);
+  background: color-mix(in srgb, var(--geo) 8%, transparent);
+}
+.research-banner .chip {
+  justify-self: start;
+}
+.research-banner p {
+  margin: 0;
+}
+.coh-compare {
+  display: grid;
+  gap: 10px;
+}
+.coh-compare > div {
+  display: grid;
+  gap: 4px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+.coh-compare > div:first-child {
+  border-color: var(--line-strong);
+}
+.coh-compare p {
+  margin: 0;
+}
+.layer-meta {
+  padding: 6px 0 6px 24px;
+}
+.layer-meta dd {
+  overflow-wrap: anywhere;
+}
+.break,
+.file-list li {
+  overflow-wrap: anywhere;
+}
+.file-list {
+  display: grid;
+  gap: 2px;
+  max-height: 220px;
+  overflow-y: auto;
+}
+.research-inspect {
+  width: 320px;
+  max-height: calc(100% - 20px);
+  overflow-y: auto;
+}
+.research-inspect .dl {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+}
+.date-strip {
+  position: relative;
+  height: 64px;
+  margin: 4px 16px 0;
+}
+.date-axis {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 10px;
+  border-top: 1px solid var(--line-strong);
+}
+.date-pair {
+  position: absolute;
+  top: 7px;
+  height: 7px;
+  background: color-mix(in srgb, var(--geo) 35%, transparent);
+  border-radius: 4px;
+}
+.date-mark {
+  position: absolute;
+  top: 4px;
+  transform: translateX(-50%);
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  white-space: nowrap;
+}
+.date-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid var(--surface);
+  background: var(--geo-text);
+}
+.date-mark.s2 .date-dot {
+  background: var(--accent);
+  border-radius: 2px;
+}
+.date-mark.above {
+  top: auto;
+  bottom: calc(100% - 17px);
+  grid-auto-flow: row;
+}
+.date-mark.above .date-dot {
+  order: 3;
+}
+.date-strip {
+  margin-top: 44px;
+}
+@media (max-width: 900px) {
+  .research-inspect {
+    width: auto;
+    max-height: 55%;
+  }
+  .date-strip {
+    margin: 48px 44px 0;
+  }
+}
+.banner-research {
+  background: color-mix(in srgb, var(--geo) 14%, var(--surface));
+  border-bottom-color: var(--geo);
+}
+.shell-chip {
+  line-height: 22px;
+}
+.reason-codes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.reason-codes .chip {
+  font-family: var(--mono, ui-monospace, monospace);
+  font-size: 10px;
+}
+.site-research-note,
+.prose .research-banner {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: var(--r);
+}
+.site-research-note .btn,
+.prose .research-banner .btn {
+  justify-self: start;
 }

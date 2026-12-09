@@ -1,0 +1,119 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "candidate-56",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              69.199375,
+              53.39930555555556
+            ],
+            [
+              69.21604166666667,
+              53.39930555555556
+            ],
+            [
+              69.21604166666667,
+              53.42291666666667
+            ],
+            [
+              69.199375,
+              53.42291666666667
+            ],
+            [
+              69.199375,
+              53.39930555555556
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cells": 690,
+        "geometry_meaning": "bounding box of component, not homogeneous footprint",
+        "median_coherence": 0.7038955688476562,
+        "stability": "unverified; single-pair candidate only",
+        "reference_applied": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "candidate-121",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              69.220625,
+              53.38958333333334
+            ],
+            [
+              69.230625,
+              53.38958333333334
+            ],
+            [
+              69.230625,
+              53.40152777777779
+            ],
+            [
+              69.220625,
+              53.40152777777779
+            ],
+            [
+              69.220625,
+              53.38958333333334
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cells": 385,
+        "geometry_meaning": "bounding box of component, not homogeneous footprint",
+        "median_coherence": 0.6983749866485596,
+        "stability": "unverified; single-pair candidate only",
+        "reference_applied": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "candidate-133",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              69.17812500000001,
+              53.39541666666667
+            ],
+            [
+              69.18479166666667,
+              53.39541666666667
+            ],
+            [
+              69.18479166666667,
+              53.399305555555564
+            ],
+            [
+              69.17812500000001,
+              53.399305555555564
+            ],
+            [
+              69.17812500000001,
+              53.39541666666667
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cells": 90,
+        "geometry_meaning": "bounding box of component, not homogeneous footprint",
+        "median_coherence": 0.6800169348716736,
+        "stability": "unverified; single-pair candidate only",
+        "reference_applied": false
+      }
+    }
+  ]
+}

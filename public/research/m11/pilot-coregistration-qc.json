@@ -1,0 +1,59 @@
+{
+  "status": "coregistration_diagnostic_gate_passed",
+  "gates": {
+    "finite_esd_samples": true,
+    "finite_applied_corrections": true,
+    "range_matching_has_accepted_points": true,
+    "at_least_two_common_bursts": true
+  },
+  "esd_catalog": {
+    "Median": -0.0012687671114690602,
+    "Mean": -0.0012005028938187152,
+    "Std": 0.0027288469105078298,
+    "coherence threshold": 0.85,
+    "number of coherent points": 4252.0
+  },
+  "range_catalog": {
+    "Median": 0.046875,
+    "Mean": 0.034904063205417606,
+    "Std": 0.31487543495879144,
+    "coherence threshold": 0.85,
+    "number of coherent points": 2215.0,
+    "snr threshold": 8.0
+  },
+  "esd_offset_quantiles_pixels": {
+    "0.01": -0.008016608748584985,
+    "0.05": -0.0055483384290710095,
+    "0.25": -0.002830411307513714,
+    "0.5": -0.0012687671114690602,
+    "0.75": 0.00041912169399438426,
+    "0.95": 0.0032265394227579233,
+    "0.99": 0.005955972811207174
+  },
+  "esd_valid_samples": 4252,
+  "esd_candidate_pixels": 156384,
+  "esd_mad_pixels": 0.0016149521106854081,
+  "applied_timing_correction_s": -2.608022229213026e-06,
+  "applied_range_correction_m": 0.08131118329296994,
+  "common_bursts_by_swath": [
+    0,
+    0,
+    5
+  ],
+  "baseline_catalog": {
+    "IW-3 Number of bursts in reference": "5",
+    "IW-3 First common burst in reference": "0",
+    "IW-3 Last common burst in reference": "5",
+    "IW-3 Number of bursts in secondary": "5",
+    "IW-3 First common burst in secondary": "0",
+    "IW-3 Last common burst in secondary": "5",
+    "IW-3 Number of common bursts": "5",
+    "IW-3 Bpar at midrange for first common burst": "-75.5841551773038",
+    "IW-3 Bperp at midrange for first common burst": "79.51750505978254",
+    "IW-3 Bpar at midrange for last common burst": "-75.50038850178306",
+    "IW-3 Bperp at midrange for last common burst": "79.49749858973831"
+  },
+  "interpretation": "Finite ESD and accepted amplitude matches permit exploratory IFG formation; not independent subpixel accuracy validation",
+  "residual_validation": "ESD uses overlap data used for correction; no ground control or independent residual accuracy measurement",
+  "phase_unwrapping": false
+}

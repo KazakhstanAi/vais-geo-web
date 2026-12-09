@@ -112,3 +112,75 @@ Skills used (installed globally after reading them): `frontend-design` (Anthropi
 | Mobile | Bottom tab bar, map-first Explorer, collapsed legend, bottom-sheet inspection, labelled-block tables |
 
 Tests after the pass: 41/41 unit, 38/38 E2E (6 new: readiness, landing imagery and attribution, panel collapse/resize, chart table view, mobile tab bar, mobile table overflow), axe WCAG 2.2 AA clean in both themes. Before/after: [docs/screenshots/BEFORE_AFTER.md](screenshots/BEFORE_AFTER.md).
+
+## 8. v0.2-alpha: experimental scientific data integration (2026-12-09)
+
+**Source.** The M1.1 publication bundle `central-asia-geoai/data/processed/m11-publication`, snapshot `m11-0cd16ebeb4be2957`, status `under_review` / `conditionally_accepted_research_only`. It contains 19 COGs, `layer-manifest.json`, `scientific-qc.json`, optical, ESD and registration metadata, and processing lineage. The handoff archive `Altyntau_InSAR_Results_2026-12-09` holds byte-identical copies.
+
+**What was built.**
+
+- **Experimental Research mode** in the Explorer (`?mode=research`, data-mode switch in the left panel). It is a lazily loaded chunk (`ResearchExplorer`, 26 KB gzip, including the geotiff decoder). The synthetic demo mode is unchanged. Switching modes clears every mode-specific URL parameter. The shell banner and top-bar chip change to "Experimental research", so the "all data synthetic" banner never covers real products.
+- **Layers.**
+  - Sentinel-2 true colour (BOA reflectance, fixed 0–0.3 stretch), NDWI and SCL.
+  - SAR amplitude: uncalibrated, log stretch over the 2nd–98th percentile.
+  - Primary SLC coherence.
+  - Filtered phase consistency (ISCE2 `phsig.cor`, first-pilot export). It is marked diagnostic and "not coherence".
+  - Wrapped phase, filtered and unfiltered, plus the filter-induced phase change. All in radians, on a cyclic scale.
+  - Masks: derived ROI outline (dashed, labelled "not a facility boundary"), unsupported cells, not optically clear, measurement quality (unassessed hatch), reference-area candidates (unverified), and the 15 registration diagnostic centres.
+- **Controls.**
+  - Per-layer opacity; layers and threshold are shareable in the URL (`rl`, `th`).
+  - Coherence threshold slider (0.20–0.80) over the same estimator and denominator as the QC report, with a live cross-check against the QC table.
+  - Numerical point inspection of every layer at the clicked cell, with row, column and cell size.
+  - PNG export with an EXPERIMENTAL footer and Copernicus attribution.
+- **Metadata shown.**
+  - Manifest units verbatim and a short unit label.
+  - Sensing interval or time per layer; acquisitions with SAFE names, orbit and polarisation; temporal and perpendicular baseline.
+  - Processing: ISCE2 2.6.5, IW3 VV, 4 × 20 looks, Goldstein 0.5, unwrapping not run.
+  - Grid, snapshot, run and QC time; served-file and code-receipt SHA-256.
+  - All manifest and mask limitations, localised in EN and RU. Unknown sentences are shown verbatim.
+  - A "Not shown for this pair" list: displacement, velocity, anomaly results and safety conclusions.
+- **Measurement quality** is "Unassessed" everywhere: the badge, each layer's details and point inspection (code 255). Any other code is reported as unknown, never as accepted. The manifest's `valid_fraction` is labelled "Numerical support" with its scope. An E2E test caught an earlier label, "Quality 100 %", which was corrected.
+- **Entry points.** The Altyntau object page links to the research mode; its readiness gates and measurement status are unchanged. The Research page has a new "Experimental products (M1.1)" section.
+
+**Delivery decision.** Static, checksum-verified COGs decoded in the browser instead of TiTiler; see [RESEARCH_DATA_DELIVERY.md](RESEARCH_DATA_DELIVERY.md). `scripts/sync-research-bundle.mjs` copies and verifies 28 files (3.76 MiB) and writes `delivery.json`. `filtered_interferogram_complex.tif` (complex64) is not served. `/research/m11/*` is sent with `X-Robots-Tag: noindex` and a one-hour revalidated cache.
+
+**Separation guarantees** (tests/research.test.ts):
+
+- `src/research/*` and `ResearchExplorer` never import the demo adapter, the generator or the synthetic renderer, and demo code never references research assets.
+- The demo registry keeps Altyntau without geometry or measurements.
+- Research layer keys, quantities and titles contain no displacement, velocity, anomaly, probability or safety quantity, and no displacement units.
+
+**Tests.**
+
+| Suite | Result |
+| --- | --- |
+| Vitest | 68, including 27 new research integration tests on the served files |
+| Playwright | 50: 11 new research tests on desktop, 1 new mobile test, and axe WCAG 2.2 AA in research mode for both themes |
+
+The research integration tests cover:
+
+- schema validation of the manifest and QC;
+- verbatim units for each layer;
+- one shared grid for all decoded COGs;
+- SAR pair and optical sensing times;
+- SHA-256 of the served files;
+- topsApp parameters;
+- localisation of every limitation;
+- phase within [−π, π] and coherence within [0, 1];
+- labelling of the amplitude as uncalibrated;
+- no displacement units;
+- NaN rendered transparent and sampled as null;
+- unassessed measurement quality;
+- registration classes;
+- ROI and support counts;
+- all seven QC threshold rows reproduced cell for cell;
+- median coherence 0.4373 versus phase consistency 0.9710;
+- a closed ROI outline;
+- separation of the research and demo modes.
+
+**Open items.**
+
+- Staging is a public `workers.dev` URL. It now serves real research rasters of a named facility (noindex). Put staging behind Cloudflare Access if that is not acceptable.
+- The cyclic phase colour map is a hand-sampled approximation, like the other maps.
+- The layer manifest is a local proposal: `download_href` and `tile_template` are null and no Engine contract exists yet.
+- The bundle is under scientific review; re-sync and re-test when a reviewed version is published.

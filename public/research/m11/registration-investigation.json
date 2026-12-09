@@ -1,0 +1,1137 @@
+{
+  "protocol": "M1.1 diagnostic sensitivity v1; same 15 centres, unchanged original gates",
+  "acceptance_thresholds_changed": false,
+  "phase_unwrapping": false,
+  "records": [
+    {
+      "offset_east_north_m": [
+        -2000,
+        -1700
+      ],
+      "derived_lon_lat": [
+        69.16271274532161,
+        53.395276890715174
+      ],
+      "burst_index_one_based": 3,
+      "original_eligible": false,
+      "local_5x5_primary_coherence_median": 0.5047502517700195,
+      "tests": [
+        {
+          "size": 128,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -0.25,
+            -0.25
+          ],
+          "log_amplitude_pearson_before_alignment": 0.12943107347171287,
+          "log_amplitude_pearson_after_alignment": 0.13217336199792354,
+          "normalized_registration_error": 0.9942884189799399,
+          "zero_fractions": [
+            0.0006103515625,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.634111762046814,
+            0.616977870464325
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.34578334483390055
+        },
+        {
+          "size": 256,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -0.1,
+            -0.15
+          ],
+          "log_amplitude_pearson_before_alignment": 0.21266794389782306,
+          "log_amplitude_pearson_after_alignment": 0.1945889743789145,
+          "normalized_registration_error": 0.9915731806566315,
+          "zero_fractions": [
+            0.0006561279296875,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.6791331768035889,
+            0.654644250869751
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.5965228298566569
+        },
+        {
+          "size": 512,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -0.05,
+            -0.1
+          ],
+          "log_amplitude_pearson_before_alignment": 0.29064315680593755,
+          "log_amplitude_pearson_after_alignment": 0.3074779008794932,
+          "normalized_registration_error": 0.9784144782331,
+          "zero_fractions": [
+            0.000701904296875,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7273914813995361,
+            0.7036840915679932
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.677077470944954
+        }
+      ]
+    },
+    {
+      "offset_east_north_m": [
+        -1000,
+        -1700
+      ],
+      "derived_lon_lat": [
+        69.1777452608827,
+        53.39527972979306
+      ],
+      "burst_index_one_based": 3,
+      "original_eligible": true,
+      "local_5x5_primary_coherence_median": 0.4882006347179413,
+      "tests": [
+        {
+          "size": 128,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.0,
+            -0.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.33792387037417543,
+          "log_amplitude_pearson_after_alignment": 0.31878879065869425,
+          "normalized_registration_error": 0.9566187930568983,
+          "zero_fractions": [
+            0.00054931640625,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7300394177436829,
+            0.739081084728241
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7713870781986941
+        },
+        {
+          "size": 256,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -0.05,
+            0.0
+          ],
+          "log_amplitude_pearson_before_alignment": 0.341551262998417,
+          "log_amplitude_pearson_after_alignment": 0.34086163763465066,
+          "normalized_registration_error": 0.9396796865372592,
+          "zero_fractions": [
+            0.00079345703125,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7553188800811768,
+            0.7233741879463196
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7569618591891636
+        },
+        {
+          "size": 512,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -0.05,
+            0.0
+          ],
+          "log_amplitude_pearson_before_alignment": 0.3032258232122516,
+          "log_amplitude_pearson_after_alignment": 0.31735504251591656,
+          "normalized_registration_error": 0.9378650912238513,
+          "zero_fractions": [
+            0.00078582763671875,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7376482486724854,
+            0.7055758833885193
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7178882543237471
+        }
+      ]
+    },
+    {
+      "offset_east_north_m": [
+        0,
+        -1700
+      ],
+      "derived_lon_lat": [
+        69.19277777777778,
+        53.39528067615241
+      ],
+      "burst_index_one_based": 3,
+      "original_eligible": true,
+      "local_5x5_primary_coherence_median": 0.631121039390564,
+      "tests": [
+        {
+          "size": 128,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.05,
+            -0.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.34121711963227197,
+          "log_amplitude_pearson_after_alignment": 0.37992902821502555,
+          "normalized_registration_error": 0.9162778699736509,
+          "zero_fractions": [
+            0.00128173828125,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7671787142753601,
+            0.7149966359138489
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7280136543628508
+        },
+        {
+          "size": 256,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.0,
+            -0.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.27461476136070345,
+          "log_amplitude_pearson_after_alignment": 0.2898850677858224,
+          "normalized_registration_error": 0.9368361415818084,
+          "zero_fractions": [
+            0.000885009765625,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7270257472991943,
+            0.6877834796905518
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7161037754365643
+        },
+        {
+          "size": 512,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.05,
+            0.0
+          ],
+          "log_amplitude_pearson_before_alignment": 0.26187908995748815,
+          "log_amplitude_pearson_after_alignment": 0.27002749771692497,
+          "normalized_registration_error": 0.955514358375191,
+          "zero_fractions": [
+            0.000823974609375,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7163350582122803,
+            0.6863387823104858
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.6953798397575952
+        }
+      ]
+    },
+    {
+      "offset_east_north_m": [
+        1000,
+        -1700
+      ],
+      "derived_lon_lat": [
+        69.20781029467285,
+        53.39527972979306
+      ],
+      "burst_index_one_based": 3,
+      "original_eligible": false,
+      "local_5x5_primary_coherence_median": 0.31742361187934875,
+      "tests": [
+        {
+          "size": 128,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -1.9,
+            -13.9
+          ],
+          "log_amplitude_pearson_before_alignment": 0.24499559378389402,
+          "log_amplitude_pearson_after_alignment": 0.1469497797387368,
+          "normalized_registration_error": 0.9958724140832141,
+          "zero_fractions": [
+            0.0009765625,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.6904982924461365,
+            0.6875135898590088
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7669327402920323
+        },
+        {
+          "size": 256,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -0.2,
+            0.0
+          ],
+          "log_amplitude_pearson_before_alignment": 0.3630955728027975,
+          "log_amplitude_pearson_after_alignment": 0.3964044311404911,
+          "normalized_registration_error": 0.9542433462354949,
+          "zero_fractions": [
+            0.0008697509765625,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7497270703315735,
+            0.7361083030700684
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.8374492552666706
+        },
+        {
+          "size": 512,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -0.05,
+            0.0
+          ],
+          "log_amplitude_pearson_before_alignment": 0.3022688607135827,
+          "log_amplitude_pearson_after_alignment": 0.3178387928073311,
+          "normalized_registration_error": 0.9356982196577209,
+          "zero_fractions": [
+            0.000743865966796875,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.724962055683136,
+            0.7134437561035156
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7488429848869277
+        }
+      ]
+    },
+    {
+      "offset_east_north_m": [
+        2000,
+        -1700
+      ],
+      "derived_lon_lat": [
+        69.22284281023394,
+        53.395276890715174
+      ],
+      "burst_index_one_based": 3,
+      "original_eligible": true,
+      "local_5x5_primary_coherence_median": 0.6659613847732544,
+      "tests": [
+        {
+          "size": 128,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.1,
+            0.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.3569725070514823,
+          "log_amplitude_pearson_after_alignment": 0.4077417767022044,
+          "normalized_registration_error": 0.9094479628016917,
+          "zero_fractions": [
+            0.000244140625,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7018636465072632,
+            0.6966248750686646
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7631998188252872
+        },
+        {
+          "size": 256,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.05,
+            0.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.3178950451260494,
+          "log_amplitude_pearson_after_alignment": 0.3404712664300382,
+          "normalized_registration_error": 0.9230140730219141,
+          "zero_fractions": [
+            0.00042724609375,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.6998561024665833,
+            0.72001051902771
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7313413102741461
+        },
+        {
+          "size": 512,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.05,
+            0.0
+          ],
+          "log_amplitude_pearson_before_alignment": 0.29076541034154174,
+          "log_amplitude_pearson_after_alignment": 0.2953507030680312,
+          "normalized_registration_error": 0.9362703928644981,
+          "zero_fractions": [
+            0.00046539306640625,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.6900631189346313,
+            0.709352970123291
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7753807522188043
+        }
+      ]
+    },
+    {
+      "offset_east_north_m": [
+        -2000,
+        0
+      ],
+      "derived_lon_lat": [
+        69.16270197514734,
+        53.41055176852217
+      ],
+      "burst_index_one_based": 3,
+      "original_eligible": false,
+      "local_5x5_primary_coherence_median": 0.4977797865867615,
+      "tests": [
+        {
+          "size": 128,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -0.05,
+            -0.1
+          ],
+          "log_amplitude_pearson_before_alignment": 0.24929306192305273,
+          "log_amplitude_pearson_after_alignment": 0.27497520646133944,
+          "normalized_registration_error": 0.9473354870909921,
+          "zero_fractions": [
+            0.0008544921875,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7091370820999146,
+            0.6974008083343506
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7037978127050086
+        },
+        {
+          "size": 256,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -0.05,
+            -0.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.24165703243904227,
+          "log_amplitude_pearson_after_alignment": 0.25822204366851226,
+          "normalized_registration_error": 0.9648749762255966,
+          "zero_fractions": [
+            0.0009918212890625,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.6971423625946045,
+            0.6784976720809937
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.6408622911918086
+        },
+        {
+          "size": 512,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -0.05,
+            -0.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.23842466346828692,
+          "log_amplitude_pearson_after_alignment": 0.24153945507550822,
+          "normalized_registration_error": 0.9654717877451594,
+          "zero_fractions": [
+            0.00069427490234375,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7032703161239624,
+            0.6754883527755737
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.6103299559273212
+        }
+      ]
+    },
+    {
+      "offset_east_north_m": [
+        -1000,
+        0
+      ],
+      "derived_lon_lat": [
+        69.17773987579473,
+        53.41055460879717
+      ],
+      "burst_index_one_based": 3,
+      "original_eligible": true,
+      "local_5x5_primary_coherence_median": 0.536849856376648,
+      "tests": [
+        {
+          "size": 128,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.2,
+            0.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.38420542737635743,
+          "log_amplitude_pearson_after_alignment": 0.3874620193931738,
+          "normalized_registration_error": 0.9626259001051048,
+          "zero_fractions": [
+            0.001220703125,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.744814932346344,
+            0.7398219108581543
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.831620637813553
+        },
+        {
+          "size": 256,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.05,
+            0.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.3958747158754346,
+          "log_amplitude_pearson_after_alignment": 0.4252852641439944,
+          "normalized_registration_error": 0.9160593013330366,
+          "zero_fractions": [
+            0.0011444091796875,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7793539762496948,
+            0.7587900757789612
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7913927068075728
+        },
+        {
+          "size": 512,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.0,
+            0.0
+          ],
+          "log_amplitude_pearson_before_alignment": 0.27616185326575887,
+          "log_amplitude_pearson_after_alignment": 0.2765991800005897,
+          "normalized_registration_error": 0.9121083607544164,
+          "zero_fractions": [
+            0.00081634521484375,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7180846333503723,
+            0.6923076510429382
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.676702228947256
+        }
+      ]
+    },
+    {
+      "offset_east_north_m": [
+        0,
+        0
+      ],
+      "derived_lon_lat": [
+        69.19277777777778,
+        53.410555555555554
+      ],
+      "burst_index_one_based": 3,
+      "original_eligible": false,
+      "local_5x5_primary_coherence_median": 0.2880305349826813,
+      "tests": [
+        {
+          "size": 128,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -18.15,
+            20.9
+          ],
+          "log_amplitude_pearson_before_alignment": -0.005453376242907595,
+          "log_amplitude_pearson_after_alignment": null,
+          "normalized_registration_error": 0.9977110379486444,
+          "zero_fractions": [
+            0.00115966796875,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.6287210583686829,
+            0.6016474366188049
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.06164704833600394
+        },
+        {
+          "size": 256,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -2.1,
+            10.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.22990668550982915,
+          "log_amplitude_pearson_after_alignment": 0.11887723996149341,
+          "normalized_registration_error": 0.9991448906233587,
+          "zero_fractions": [
+            0.00115966796875,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7122727036476135,
+            0.6860166788101196
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7418468756376453
+        },
+        {
+          "size": 512,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.0,
+            0.1
+          ],
+          "log_amplitude_pearson_before_alignment": 0.29876749572002353,
+          "log_amplitude_pearson_after_alignment": 0.3054915513165227,
+          "normalized_registration_error": 0.9698272465455399,
+          "zero_fractions": [
+            0.0007781982421875,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7343249320983887,
+            0.704537034034729
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7173189622889389
+        }
+      ]
+    },
+    {
+      "offset_east_north_m": [
+        1000,
+        0
+      ],
+      "derived_lon_lat": [
+        69.20781567976083,
+        53.41055460879717
+      ],
+      "burst_index_one_based": 3,
+      "original_eligible": false,
+      "local_5x5_primary_coherence_median": 0.2928868532180786,
+      "tests": [
+        {
+          "size": 128,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -2.2,
+            -8.35
+          ],
+          "log_amplitude_pearson_before_alignment": 0.193304483561423,
+          "log_amplitude_pearson_after_alignment": 0.12981367201259814,
+          "normalized_registration_error": 0.9969817324704476,
+          "zero_fractions": [
+            0.0013427734375,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.666094958782196,
+            0.669421911239624
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.5430546794015674
+        },
+        {
+          "size": 256,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.05,
+            -0.2
+          ],
+          "log_amplitude_pearson_before_alignment": 0.37547177982129265,
+          "log_amplitude_pearson_after_alignment": 0.3952884004016019,
+          "normalized_registration_error": 0.9776840026880003,
+          "zero_fractions": [
+            0.00103759765625,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7726869583129883,
+            0.7355797290802002
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.8123138357596268
+        },
+        {
+          "size": 512,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -0.05,
+            -0.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.3232672212722533,
+          "log_amplitude_pearson_after_alignment": 0.33547008550368107,
+          "normalized_registration_error": 0.9231627611221841,
+          "zero_fractions": [
+            0.000675201416015625,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7410540580749512,
+            0.7141579389572144
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7523548002301652
+        }
+      ]
+    },
+    {
+      "offset_east_north_m": [
+        2000,
+        0
+      ],
+      "derived_lon_lat": [
+        69.22285358040821,
+        53.41055176852217
+      ],
+      "burst_index_one_based": 3,
+      "original_eligible": false,
+      "local_5x5_primary_coherence_median": 0.3503764867782593,
+      "tests": [
+        {
+          "size": 128,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.1,
+            0.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.19385050992970218,
+          "log_amplitude_pearson_after_alignment": 0.21212101731202437,
+          "normalized_registration_error": 0.9832209210581014,
+          "zero_fractions": [
+            0.00054931640625,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.6716137528419495,
+            0.7112061381340027
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.5996067273350127
+        },
+        {
+          "size": 256,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.05,
+            -0.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.265122357232132,
+          "log_amplitude_pearson_after_alignment": 0.25566646170429924,
+          "normalized_registration_error": 0.9793675770086571,
+          "zero_fractions": [
+            0.00048828125,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.6910262703895569,
+            0.7196686863899231
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7231943757892636
+        },
+        {
+          "size": 512,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.05,
+            0.0
+          ],
+          "log_amplitude_pearson_before_alignment": 0.376684897008678,
+          "log_amplitude_pearson_after_alignment": 0.35925437854824843,
+          "normalized_registration_error": 0.9680903113602594,
+          "zero_fractions": [
+            0.000461578369140625,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7239136099815369,
+            0.7464994192123413
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.8213817343470066
+        }
+      ]
+    },
+    {
+      "offset_east_north_m": [
+        -2000,
+        1700
+      ],
+      "derived_lon_lat": [
+        69.16269119583123,
+        53.425826607016276
+      ],
+      "burst_index_one_based": 3,
+      "original_eligible": false,
+      "local_5x5_primary_coherence_median": 0.39438456296920776,
+      "tests": [
+        {
+          "size": 128,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -0.55,
+            -0.35
+          ],
+          "log_amplitude_pearson_before_alignment": 0.17645489346177431,
+          "log_amplitude_pearson_after_alignment": 0.16488981228076957,
+          "normalized_registration_error": 0.9936561975413157,
+          "zero_fractions": [
+            0.00018310546875,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.6858398914337158,
+            0.6569334864616394
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.41589861019715746
+        },
+        {
+          "size": 256,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -0.05,
+            0.0
+          ],
+          "log_amplitude_pearson_before_alignment": 0.27409978760179754,
+          "log_amplitude_pearson_after_alignment": 0.27479048821871055,
+          "normalized_registration_error": 0.9776381071391398,
+          "zero_fractions": [
+            0.00067138671875,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7295935750007629,
+            0.7103859782218933
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.610233809071363
+        },
+        {
+          "size": 512,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.0,
+            0.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.25445518799385936,
+          "log_amplitude_pearson_after_alignment": 0.2607828982007171,
+          "normalized_registration_error": 0.9685951522146199,
+          "zero_fractions": [
+            0.000576019287109375,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7140299081802368,
+            0.697896420955658
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.635022491476193
+        }
+      ]
+    },
+    {
+      "offset_east_north_m": [
+        -1000,
+        1700
+      ],
+      "derived_lon_lat": [
+        69.17773448613582,
+        53.42582944848938
+      ],
+      "burst_index_one_based": 3,
+      "original_eligible": false,
+      "local_5x5_primary_coherence_median": 0.4158044755458832,
+      "tests": [
+        {
+          "size": 128,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.05,
+            0.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.24122873927406369,
+          "log_amplitude_pearson_after_alignment": 0.22826779479149487,
+          "normalized_registration_error": 0.9759537648498201,
+          "zero_fractions": [
+            0.0009765625,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7122212648391724,
+            0.6732347011566162
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.5998076209853405
+        },
+        {
+          "size": 256,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.05,
+            0.0
+          ],
+          "log_amplitude_pearson_before_alignment": 0.25005125497368813,
+          "log_amplitude_pearson_after_alignment": 0.2546152081229716,
+          "normalized_registration_error": 0.9693390280886869,
+          "zero_fractions": [
+            0.0009002685546875,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7035495042800903,
+            0.6856075525283813
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.6423194099091779
+        },
+        {
+          "size": 512,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.0,
+            0.0
+          ],
+          "log_amplitude_pearson_before_alignment": 0.29812744492533294,
+          "log_amplitude_pearson_after_alignment": 0.3028160124516784,
+          "normalized_registration_error": 0.965350485660382,
+          "zero_fractions": [
+            0.00072479248046875,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7403411865234375,
+            0.7017478942871094
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.6665262865641249
+        }
+      ]
+    },
+    {
+      "offset_east_north_m": [
+        0,
+        1700
+      ],
+      "derived_lon_lat": [
+        69.19277777777778,
+        53.425830395647125
+      ],
+      "burst_index_one_based": 3,
+      "original_eligible": true,
+      "local_5x5_primary_coherence_median": 0.5169996023178101,
+      "tests": [
+        {
+          "size": 128,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.05,
+            0.15
+          ],
+          "log_amplitude_pearson_before_alignment": 0.28019043196181975,
+          "log_amplitude_pearson_after_alignment": 0.3266560712898798,
+          "normalized_registration_error": 0.9311242446125435,
+          "zero_fractions": [
+            0.0003662109375,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.6907787322998047,
+            0.7038100957870483
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7191431720496719
+        },
+        {
+          "size": 256,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.05,
+            0.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.26718620948413835,
+          "log_amplitude_pearson_after_alignment": 0.25978133095535866,
+          "normalized_registration_error": 0.9500667964853465,
+          "zero_fractions": [
+            0.000701904296875,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7100028991699219,
+            0.6936895251274109
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.6760737094766747
+        },
+        {
+          "size": 512,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.0,
+            0.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.32540135287958766,
+          "log_amplitude_pearson_after_alignment": 0.33212492768956825,
+          "normalized_registration_error": 0.9621401996095653,
+          "zero_fractions": [
+            0.000766754150390625,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7602840065956116,
+            0.7107961177825928
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.6930464543916464
+        }
+      ]
+    },
+    {
+      "offset_east_north_m": [
+        1000,
+        1700
+      ],
+      "derived_lon_lat": [
+        69.20782106941974,
+        53.42582944848938
+      ],
+      "burst_index_one_based": 3,
+      "original_eligible": false,
+      "local_5x5_primary_coherence_median": 0.49351608753204346,
+      "tests": [
+        {
+          "size": 128,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -0.1,
+            0.2
+          ],
+          "log_amplitude_pearson_before_alignment": 0.26059717196457893,
+          "log_amplitude_pearson_after_alignment": 0.2472566311814805,
+          "normalized_registration_error": 0.9766435165451814,
+          "zero_fractions": [
+            0.00079345703125,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7565551400184631,
+            0.6784489154815674
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.5718107130754879
+        },
+        {
+          "size": 256,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -0.05,
+            0.05
+          ],
+          "log_amplitude_pearson_before_alignment": 0.2895827432591084,
+          "log_amplitude_pearson_after_alignment": 0.30138497297551214,
+          "normalized_registration_error": 0.9713597798401202,
+          "zero_fractions": [
+            0.000732421875,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7484557032585144,
+            0.69181889295578
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.6796768178947454
+        },
+        {
+          "size": 512,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -0.05,
+            0.0
+          ],
+          "log_amplitude_pearson_before_alignment": 0.34706938372035345,
+          "log_amplitude_pearson_after_alignment": 0.35338250602160515,
+          "normalized_registration_error": 0.9549221265568626,
+          "zero_fractions": [
+            0.0006561279296875,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7617084383964539,
+            0.7165873050689697
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7378862962217758
+        }
+      ]
+    },
+    {
+      "offset_east_north_m": [
+        2000,
+        1700
+      ],
+      "derived_lon_lat": [
+        69.22286435972433,
+        53.425826607016276
+      ],
+      "burst_index_one_based": 3,
+      "original_eligible": false,
+      "local_5x5_primary_coherence_median": 0.48067447543144226,
+      "tests": [
+        {
+          "size": 128,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            -0.1,
+            0.3
+          ],
+          "log_amplitude_pearson_before_alignment": 0.13945776240083427,
+          "log_amplitude_pearson_after_alignment": 0.15532839089236186,
+          "normalized_registration_error": 0.9874384456421719,
+          "zero_fractions": [
+            0.0003662109375,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.6501408815383911,
+            0.6239062547683716
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.42946630990134094
+        },
+        {
+          "size": 256,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.0,
+            0.1
+          ],
+          "log_amplitude_pearson_before_alignment": 0.33090262170072005,
+          "log_amplitude_pearson_after_alignment": 0.29134545413338947,
+          "normalized_registration_error": 0.9839760748480562,
+          "zero_fractions": [
+            0.0003204345703125,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.6806865930557251,
+            0.7200918197631836
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.7918560859121215
+        },
+        {
+          "size": 512,
+          "status": "measured",
+          "shift_to_align_secondary_azimuth_range_pixels": [
+            0.0,
+            0.0
+          ],
+          "log_amplitude_pearson_before_alignment": 0.39667993177996386,
+          "log_amplitude_pearson_after_alignment": 0.40143967303462347,
+          "normalized_registration_error": 0.9581151111295597,
+          "zero_fractions": [
+            0.000438690185546875,
+            0.0
+          ],
+          "log_amplitude_standard_deviations": [
+            0.7317060232162476,
+            0.7429342865943909
+          ],
+          "smoothed_amplitude_pearson_unshifted": 0.8005134689999807
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Window-size sensitivity is not independent registration truth",
+    "Amplitude correlation and phase coherence are different estimators",
+    "Smoothed amplitude correlation is diagnostic, not a replacement acceptance gate"
+  ]
+}

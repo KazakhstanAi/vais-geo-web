@@ -28,6 +28,7 @@ import {
 import { useFormat } from "../components/format";
 import { useLocalized, useT } from "../i18n";
 import { effectiveStatus } from "../lib/status";
+import { RESEARCH_SNAPSHOT_SITES } from "../research/sites";
 import { MapView } from "../map/MapView";
 import { siteCenter } from "./Explorer";
 import { ReportsTable } from "./Reports";
@@ -153,6 +154,15 @@ function Readiness({ s }: { s: Site }) {
           </li>
         ))}
       </ul>
+      {RESEARCH_SNAPSHOT_SITES[s.id] && (
+        <div className="research-banner site-research-note" data-testid="site-research-link">
+          <span className="chip chip-research">{t.researchMode.chip}</span>
+          <p className="small">{t.researchMode.siteNote}</p>
+          <Link className="btn btn-sm" to="/app/explorer?mode=research">
+            {t.researchMode.openInExplorer}
+          </Link>
+        </div>
+      )}
       <p className="small" style={{ marginTop: 12 }}>
         <Link to="/app/research">{t.site.methodLink}</Link>
       </p>

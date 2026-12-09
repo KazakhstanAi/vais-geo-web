@@ -7,3 +7,7 @@
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
+
+/research/m11/*
+  Cache-Control: public, max-age=3600, must-revalidate
+  X-Robots-Tag: noindex

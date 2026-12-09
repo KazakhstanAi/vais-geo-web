@@ -1,0 +1,198 @@
+{
+  "snapshot_id": "m11-0cd16ebeb4be2957",
+  "delivery": "static assets (Cloudflare Workers Static Assets); original bytes, checksum-verified at sync time",
+  "excluded": [
+    {
+      "layer_id": "m11-filtered_interferogram_complex",
+      "reason": "complex64; wrapped phase is served in radians instead"
+    }
+  ],
+  "files": [
+    {
+      "path": "geometric_coverage_mask.tif",
+      "bytes": 2258,
+      "sha256": "5344b4db52691132ddfab50a207c199687f062a2bb958d153083da0bf160b57d",
+      "origin": "m11-publication",
+      "layer_id": "m11-geometric_coverage_mask"
+    },
+    {
+      "path": "finite_data_mask.tif",
+      "bytes": 2262,
+      "sha256": "1867af9693a0b5cf2f66c8b65f03e6d5caa1ace1a14dbf26a4b67b3fed008596",
+      "origin": "m11-publication",
+      "layer_id": "m11-finite_data_mask"
+    },
+    {
+      "path": "valid_mask.tif",
+      "bytes": 2534,
+      "sha256": "06342fe25a644fc8ac5ee08ef5f80f1bdd4d81ed2000a64f3a98811403364b1e",
+      "origin": "m11-publication",
+      "layer_id": "m11-valid_mask"
+    },
+    {
+      "path": "analysis_roi_mask.tif",
+      "bytes": 3002,
+      "sha256": "0a5e8a6c79a9cc40c0e3bc3b3ca7c08c7a008b4a0f1e3fcfb8632cc04dc23274",
+      "origin": "m11-publication",
+      "layer_id": "m11-analysis_roi_mask"
+    },
+    {
+      "path": "measurement_quality_mask.tif",
+      "bytes": 2316,
+      "sha256": "bd7dbbaa8e445fe4abe7bead98c2331b8b1c34b666e5479e14270dc3200f7092",
+      "origin": "m11-publication",
+      "layer_id": "m11-measurement_quality_mask"
+    },
+    {
+      "path": "registration_assessment_points.tif",
+      "bytes": 2151,
+      "sha256": "5b5197605ffe1ef7693b736888c56f46beffa8b8932cf5dc85ec78f421292612",
+      "origin": "m11-publication",
+      "layer_id": "m11-registration_assessment_points"
+    },
+    {
+      "path": "wrapped_phase_radians.tif",
+      "bytes": 457102,
+      "sha256": "3b2943b207d7fa713f740921d92295ae2c44bf7177dcd2ac69483afab0d81c19",
+      "origin": "m11-publication",
+      "layer_id": "m11-wrapped_phase_radians"
+    },
+    {
+      "path": "coherence.tif",
+      "bytes": 216061,
+      "sha256": "7cfe22da217b928afd52657201dbaa390dc5a0c6726ef4dfe5c5968bc4df5eb2",
+      "origin": "m11-publication",
+      "layer_id": "m11-coherence"
+    },
+    {
+      "path": "unfiltered_wrapped_phase_radians.tif",
+      "bytes": 471220,
+      "sha256": "8c863b7ab147226f81046c4993ae34122ace80b53fc84841e1c627f4b84e5e9a",
+      "origin": "m11-publication",
+      "layer_id": "m11-unfiltered_wrapped_phase_radians"
+    },
+    {
+      "path": "filter_phase_change_radians.tif",
+      "bytes": 485614,
+      "sha256": "f7cbff0c3189c89f7a7730ce382fb751a1b82f4cb2f6a1d2e7dadcf32bc6e536",
+      "origin": "m11-publication",
+      "layer_id": "m11-filter_phase_change_radians"
+    },
+    {
+      "path": "sar_amplitude.tif",
+      "bytes": 213999,
+      "sha256": "a5989f2871a4511dddf2ad57b603a8c7a53d42e0dc2daa4acb3b62fd6932c174",
+      "origin": "m11-publication",
+      "layer_id": "m11-sar_amplitude"
+    },
+    {
+      "path": "optical_scl.tif",
+      "bytes": 14215,
+      "sha256": "a788797c8dd0339567daba7d72ff2e90904101fa0465bd760ff711a185de91a2",
+      "origin": "m11-publication",
+      "layer_id": "m11-optical_scl"
+    },
+    {
+      "path": "optical_clear_mask.tif",
+      "bytes": 5225,
+      "sha256": "72eeea524d0288c797634c0e6232d19f9f8158ab7d464d2394302aac5174bfb4",
+      "origin": "m11-publication",
+      "layer_id": "m11-optical_clear_mask"
+    },
+    {
+      "path": "true_color_reflectance.tif",
+      "bytes": 1313046,
+      "sha256": "35cb66762946fb820da18636a7560a2d4e9c583db085bd128115e40145940485",
+      "origin": "m11-publication",
+      "layer_id": "m11-true_color_reflectance"
+    },
+    {
+      "path": "ndwi.tif",
+      "bytes": 455253,
+      "sha256": "c7e4e7a4ed6c98d2e5b1085815440344fb666d8acb32f8594c372ff147708460",
+      "origin": "m11-publication",
+      "layer_id": "m11-ndwi"
+    },
+    {
+      "path": "coherence_ge_0p4_mask.tif",
+      "bytes": 15766,
+      "sha256": "046de36ed4a35e4edec67716675d738eef22ff70484f23eafe885f32eae612c9",
+      "origin": "m11-publication",
+      "layer_id": "m11-coherence_ge_0p4_mask"
+    },
+    {
+      "path": "coherence_ge_0p6_mask.tif",
+      "bytes": 8756,
+      "sha256": "5cb80eeb18f1dbfc6ad45c1696408f0a9c70271b498ea5be542abf0c61a05021",
+      "origin": "m11-publication",
+      "layer_id": "m11-coherence_ge_0p6_mask"
+    },
+    {
+      "path": "reference_candidate_mask.tif",
+      "bytes": 2754,
+      "sha256": "78a714474d85782ebe9af681c3e4583d74c0370db3a5b45535b128a1c1646c25",
+      "origin": "m11-publication",
+      "layer_id": "m11-reference_candidate_mask"
+    },
+    {
+      "path": "pilot-coregistration-qc.json",
+      "bytes": 2166,
+      "sha256": "ac3f0327f68a897a56ad0033ffaf0ef1328758bf196df93865c93cb5c168253e",
+      "origin": "m11-publication"
+    },
+    {
+      "path": "pilot-topsApp.xml",
+      "bytes": 2107,
+      "sha256": "1bd45016471db029e75ba92adeac6aa9aa5a1dd51609f7f0709c04106bd6fda1",
+      "origin": "m11-publication"
+    },
+    {
+      "path": "layer-manifest.json",
+      "bytes": 55805,
+      "sha256": "956f719c683d52edb22f524edce327c4356e16cfa86da3e6e5cf16d8ca4957e2",
+      "origin": "m11-publication"
+    },
+    {
+      "path": "scientific-qc.json",
+      "bytes": 14040,
+      "sha256": "018c47e81c441d08990e73727afe1420f6883b9d0efc8c6e5ac98a58c798c154",
+      "origin": "m11-publication"
+    },
+    {
+      "path": "optical-source.json",
+      "bytes": 40623,
+      "sha256": "55bd0a2a24bd690709f880fe0d044e0e19956caa155d13feb329ab871650b31e",
+      "origin": "m11-publication"
+    },
+    {
+      "path": "esd-review.json",
+      "bytes": 3341,
+      "sha256": "cdec95f389a348d6a4afc276cfb3f2d0234ab253c34e3b77d21a18cd98b723fa",
+      "origin": "m11-publication"
+    },
+    {
+      "path": "registration-investigation.json",
+      "bytes": 35688,
+      "sha256": "253ef3ed667bb5d327c2dc8848e0f963e7c705cf6cd82b367ddfd70526a282b5",
+      "origin": "m11-publication"
+    },
+    {
+      "path": "reference-candidates.geojson",
+      "bytes": 2789,
+      "sha256": "e142538a4151f35e3f18675dff28deb736b2cbec2a866d8fe272fa382f11421b",
+      "origin": "m11-publication"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 783,
+      "sha256": "a59c6a1c29171a82fd17342f8a2f304af87bdf69325f75ae783474dd93932c10",
+      "origin": "m11-publication"
+    },
+    {
+      "path": "filtered_phase_coherence.tif",
+      "bytes": 112459,
+      "sha256": "22ced9264ce9d989fb32bfa990c13ad7a8fdeaf44e5280ac8f51fdb5e94f7806",
+      "origin": "altyntau-summer/exports (first pilot); recorded in data/manifests/altyntau-summer/artifacts.json"
+    }
+  ]
+}

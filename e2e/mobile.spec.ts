@@ -48,3 +48,19 @@ test("mobile: objects table becomes labelled blocks without horizontal overflow"
   );
   expect(overflow).toBeLessThanOrEqual(1);
 });
+
+test("mobile: research mode is labelled, usable and without horizontal overflow", async ({ page }) => {
+  await page.goto("/app/explorer?mode=research");
+  await expect(page.getByTestId("research-shell-banner")).toBeVisible();
+  await expect(page.getByTestId("research-threshold-count")).toContainText("20,132", { timeout: 20_000 });
+  const overflow = await page.evaluate(
+    () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+  );
+  expect(overflow).toBeLessThanOrEqual(1);
+  await page.waitForTimeout(1500);
+  const map = page.locator(".ex-map .maplibregl-canvas").first();
+  const box = (await map.boundingBox())!;
+  await page.mouse.click(box.x + box.width * 0.5, box.y + box.height * 0.4);
+  await expect(page.getByTestId("research-inspect")).toBeVisible();
+  await expect(page.getByTestId("inspect-measurement-quality")).toHaveText("Unassessed (255)");
+});

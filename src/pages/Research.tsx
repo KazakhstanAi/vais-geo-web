@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import { Limitations, Panel } from "../components/data";
 import { REFERENCES } from "../content/references";
 import { useT } from "../i18n";
@@ -39,6 +40,16 @@ export default function Research({ inApp }: { inApp?: boolean }) {
         <h2>{t.research.resultsTitle}</h2>
         <div className="state-box">
           <strong>{t.research.results}</strong>
+        </div>
+      </section>
+      <section className="stack" data-testid="research-experimental">
+        <h2>{t.research.experimentalTitle}</h2>
+        <div className="research-banner">
+          <span className="chip chip-research">{t.researchMode.chip}</span>
+          <p>{t.research.experimental}</p>
+          <Link className="btn btn-sm" to="/app/explorer?mode=research">
+            {t.research.experimentalLink}
+          </Link>
         </div>
       </section>
       <section className="stack">

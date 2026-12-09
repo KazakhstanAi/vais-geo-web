@@ -71,8 +71,15 @@ export function ThemeToggle() {
   );
 }
 
-function DemoBadge() {
+function DemoBadge({ research }: { research?: boolean }) {
   const t = useT();
+  if (research)
+    return (
+      <span className="chip chip-research shell-chip">
+        <span className="hide-sm">{t.researchMode.shellBadge}</span>
+        <span className="show-sm">{t.researchMode.chip}</span>
+      </span>
+    );
   return DATA_MODE === "demo" ? <span className="demo-badge">{t.common.demoBadge}</span> : null;
 }
 
@@ -98,6 +105,8 @@ export function AppShell() {
   const openFlags =
     flags.data?.items.filter((f) => f.review_state === "open" || f.review_state === "in_review").length ?? 0;
   const full = loc.pathname.startsWith("/app/explorer");
+  // Experimental research mode shows real research products: the synthetic-data banner must not apply.
+  const research = full && new URLSearchParams(loc.search).get("mode") === "research";
   useEffect(() => setOpen(false), [loc.pathname]);
   return (
     <div className="shell">
@@ -119,14 +128,20 @@ export function AppShell() {
         </Link>
         <span className="muted small hide-sm">{t.common.tagline}</span>
         <span className="spacer" />
-        <DemoBadge />
+        <DemoBadge research={research} />
         <LocaleSwitch />
         <ThemeToggle />
       </header>
-      {DATA_MODE === "demo" && (
-        <div className="banner" role="note">
-          <strong>{t.common.demoBadge}:</strong> {t.common.demoBanner}
+      {research ? (
+        <div className="banner banner-research" role="note" data-testid="research-shell-banner">
+          <strong>{t.researchMode.shellBadge}:</strong> {t.researchMode.shellBanner}
         </div>
+      ) : (
+        DATA_MODE === "demo" && (
+          <div className="banner" role="note">
+            <strong>{t.common.demoBadge}:</strong> {t.common.demoBanner}
+          </div>
+        )
       )}
       <nav className={`sidebar${open ? " open" : ""}`} aria-label="Workspace">
         <div className="group">{t.nav.groupMonitor}</div>

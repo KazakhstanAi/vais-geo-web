@@ -1,0 +1,1567 @@
+{
+  "snapshot_id": "m11-0cd16ebeb4be2957",
+  "status": "under_review",
+  "items": [
+    {
+      "id": "m11-geometric_coverage_mask",
+      "site_id": "altyntau-tsf",
+      "asset_id": "5344b4db52691132ddfab50a207c199687f062a2bb958d153083da0bf160b57d",
+      "download_href": null,
+      "tile_template": null,
+      "units": "binary common source geometry",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": null,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": 1.0
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "85ab48ff-8ca0-4272-9b91-63ca2936738b",
+          "21f245b9-9cfe-4f40-8cf0-12179689cab9"
+        ],
+        "processing_run_id": "altyntau-summer",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": null,
+        "source_published_at": "2025-08-30T10:35:47.369660Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "geometric_coverage_mask",
+        "path": "data/processed/m11-publication/geometric_coverage_mask.tif",
+        "bytes": 2258,
+        "sha256": "5344b4db52691132ddfab50a207c199687f062a2bb958d153083da0bf160b57d",
+        "units": "binary common source geometry",
+        "nodata": null,
+        "nodata_encoding": null,
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "geometric_coverage_mask.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": [
+        "2025-08-18T01:33:45.460000Z",
+        "2025-08-30T01:34:12.767000Z"
+      ],
+      "quality_fraction_scope": "SAR numerical support within derived ROI; not per-layer optical/measurement acceptance"
+    },
+    {
+      "id": "m11-finite_data_mask",
+      "site_id": "altyntau-tsf",
+      "asset_id": "1867af9693a0b5cf2f66c8b65f03e6d5caa1ace1a14dbf26a4b67b3fed008596",
+      "download_href": null,
+      "tile_template": null,
+      "units": "binary original numerical validity",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": null,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": 1.0
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "85ab48ff-8ca0-4272-9b91-63ca2936738b",
+          "21f245b9-9cfe-4f40-8cf0-12179689cab9"
+        ],
+        "processing_run_id": "altyntau-summer",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": null,
+        "source_published_at": "2025-08-30T10:35:47.369660Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "finite_data_mask",
+        "path": "data/processed/m11-publication/finite_data_mask.tif",
+        "bytes": 2262,
+        "sha256": "1867af9693a0b5cf2f66c8b65f03e6d5caa1ace1a14dbf26a4b67b3fed008596",
+        "units": "binary original numerical validity",
+        "nodata": null,
+        "nodata_encoding": null,
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "finite_data_mask.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": [
+        "2025-08-18T01:33:45.460000Z",
+        "2025-08-30T01:34:12.767000Z"
+      ],
+      "quality_fraction_scope": "SAR numerical support within derived ROI; not per-layer optical/measurement acceptance"
+    },
+    {
+      "id": "m11-valid_mask",
+      "site_id": "altyntau-tsf",
+      "asset_id": "06342fe25a644fc8ac5ee08ef5f80f1bdd4d81ed2000a64f3a98811403364b1e",
+      "download_href": null,
+      "tile_template": null,
+      "units": "binary geometry and finite data with 2-cell edge guard",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": null,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": 1.0
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "85ab48ff-8ca0-4272-9b91-63ca2936738b",
+          "21f245b9-9cfe-4f40-8cf0-12179689cab9"
+        ],
+        "processing_run_id": "altyntau-summer",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": null,
+        "source_published_at": "2025-08-30T10:35:47.369660Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "valid_mask",
+        "path": "data/processed/m11-publication/valid_mask.tif",
+        "bytes": 2534,
+        "sha256": "06342fe25a644fc8ac5ee08ef5f80f1bdd4d81ed2000a64f3a98811403364b1e",
+        "units": "binary geometry and finite data with 2-cell edge guard",
+        "nodata": null,
+        "nodata_encoding": null,
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "valid_mask.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": [
+        "2025-08-18T01:33:45.460000Z",
+        "2025-08-30T01:34:12.767000Z"
+      ],
+      "quality_fraction_scope": "SAR numerical support within derived ROI; not per-layer optical/measurement acceptance"
+    },
+    {
+      "id": "m11-analysis_roi_mask",
+      "site_id": "altyntau-tsf",
+      "asset_id": "0a5e8a6c79a9cc40c0e3bc3b3ca7c08c7a008b4a0f1e3fcfb8632cc04dc23274",
+      "download_href": null,
+      "tile_template": null,
+      "units": "binary derived search ROI",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": null,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": 1.0
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "85ab48ff-8ca0-4272-9b91-63ca2936738b",
+          "21f245b9-9cfe-4f40-8cf0-12179689cab9"
+        ],
+        "processing_run_id": "altyntau-summer",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": null,
+        "source_published_at": "2025-08-30T10:35:47.369660Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "analysis_roi_mask",
+        "path": "data/processed/m11-publication/analysis_roi_mask.tif",
+        "bytes": 3002,
+        "sha256": "0a5e8a6c79a9cc40c0e3bc3b3ca7c08c7a008b4a0f1e3fcfb8632cc04dc23274",
+        "units": "binary derived search ROI",
+        "nodata": null,
+        "nodata_encoding": null,
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "analysis_roi_mask.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": [
+        "2025-08-18T01:33:45.460000Z",
+        "2025-08-30T01:34:12.767000Z"
+      ],
+      "quality_fraction_scope": "SAR numerical support within derived ROI; not per-layer optical/measurement acceptance"
+    },
+    {
+      "id": "m11-measurement_quality_mask",
+      "site_id": "altyntau-tsf",
+      "asset_id": "bd7dbbaa8e445fe4abe7bead98c2331b8b1c34b666e5479e14270dc3200f7092",
+      "download_href": null,
+      "tile_template": null,
+      "units": "255=unassessed, never a measurement acceptance mask",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": 255,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": null
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "85ab48ff-8ca0-4272-9b91-63ca2936738b",
+          "21f245b9-9cfe-4f40-8cf0-12179689cab9"
+        ],
+        "processing_run_id": "altyntau-summer",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": null,
+        "source_published_at": "2025-08-30T10:35:47.369660Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "measurement_quality_mask",
+        "path": "data/processed/m11-publication/measurement_quality_mask.tif",
+        "bytes": 2316,
+        "sha256": "bd7dbbaa8e445fe4abe7bead98c2331b8b1c34b666e5479e14270dc3200f7092",
+        "units": "255=unassessed, never a measurement acceptance mask",
+        "nodata": 255,
+        "nodata_encoding": 255,
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "measurement_quality_mask.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": [
+        "2025-08-18T01:33:45.460000Z",
+        "2025-08-30T01:34:12.767000Z"
+      ],
+      "quality_fraction_scope": "No validated measurement acceptance fraction"
+    },
+    {
+      "id": "m11-registration_assessment_points",
+      "site_id": "altyntau-tsf",
+      "asset_id": "5b5197605ffe1ef7693b736888c56f46beffa8b8932cf5dc85ec78f421292612",
+      "download_href": null,
+      "tile_template": null,
+      "units": "0=unassessed;1=original NCC qualified;2=inconclusive",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": 0,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": null
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "85ab48ff-8ca0-4272-9b91-63ca2936738b",
+          "21f245b9-9cfe-4f40-8cf0-12179689cab9"
+        ],
+        "processing_run_id": "altyntau-summer",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": null,
+        "source_published_at": "2025-08-30T10:35:47.369660Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "registration_assessment_points",
+        "path": "data/processed/m11-publication/registration_assessment_points.tif",
+        "bytes": 2151,
+        "sha256": "5b5197605ffe1ef7693b736888c56f46beffa8b8932cf5dc85ec78f421292612",
+        "units": "0=unassessed;1=original NCC qualified;2=inconclusive",
+        "nodata": 0,
+        "nodata_encoding": 0,
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "registration_assessment_points.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": [
+        "2025-08-18T01:33:45.460000Z",
+        "2025-08-30T01:34:12.767000Z"
+      ],
+      "quality_fraction_scope": "No validated measurement acceptance fraction"
+    },
+    {
+      "id": "m11-filtered_interferogram_complex",
+      "site_id": "altyntau-tsf",
+      "asset_id": "40b22b2d75f01d1267dcbf52c798e03f6a1b9ef775a7ae71523e04105460c3d5",
+      "download_href": null,
+      "tile_template": null,
+      "units": "arbitrary complex units",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": null,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": 1.0
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "85ab48ff-8ca0-4272-9b91-63ca2936738b",
+          "21f245b9-9cfe-4f40-8cf0-12179689cab9"
+        ],
+        "processing_run_id": "altyntau-summer",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": null,
+        "source_published_at": "2025-08-30T10:35:47.369660Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "filtered_interferogram_complex",
+        "path": "data/processed/m11-publication/filtered_interferogram_complex.tif",
+        "bytes": 982507,
+        "sha256": "40b22b2d75f01d1267dcbf52c798e03f6a1b9ef775a7ae71523e04105460c3d5",
+        "units": "arbitrary complex units",
+        "nodata": null,
+        "nodata_encoding": "NaN",
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "filtered_interferogram_complex.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": [
+        "2025-08-18T01:33:45.460000Z",
+        "2025-08-30T01:34:12.767000Z"
+      ],
+      "quality_fraction_scope": "SAR numerical support within derived ROI; not per-layer optical/measurement acceptance"
+    },
+    {
+      "id": "m11-wrapped_phase_radians",
+      "site_id": "altyntau-tsf",
+      "asset_id": "3b2943b207d7fa713f740921d92295ae2c44bf7177dcd2ac69483afab0d81c19",
+      "download_href": null,
+      "tile_template": null,
+      "units": "rad",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": null,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": 1.0
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "85ab48ff-8ca0-4272-9b91-63ca2936738b",
+          "21f245b9-9cfe-4f40-8cf0-12179689cab9"
+        ],
+        "processing_run_id": "altyntau-summer",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": null,
+        "source_published_at": "2025-08-30T10:35:47.369660Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "wrapped_phase_radians",
+        "path": "data/processed/m11-publication/wrapped_phase_radians.tif",
+        "bytes": 457102,
+        "sha256": "3b2943b207d7fa713f740921d92295ae2c44bf7177dcd2ac69483afab0d81c19",
+        "units": "rad",
+        "nodata": null,
+        "nodata_encoding": "NaN",
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "wrapped_phase_radians.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": [
+        "2025-08-18T01:33:45.460000Z",
+        "2025-08-30T01:34:12.767000Z"
+      ],
+      "quality_fraction_scope": "SAR numerical support within derived ROI; not per-layer optical/measurement acceptance"
+    },
+    {
+      "id": "m11-coherence",
+      "site_id": "altyntau-tsf",
+      "asset_id": "7cfe22da217b928afd52657201dbaa390dc5a0c6726ef4dfe5c5968bc4df5eb2",
+      "download_href": null,
+      "tile_template": null,
+      "units": "unitless original SLC correlation estimator",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": null,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": 1.0
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "85ab48ff-8ca0-4272-9b91-63ca2936738b",
+          "21f245b9-9cfe-4f40-8cf0-12179689cab9"
+        ],
+        "processing_run_id": "altyntau-summer",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": null,
+        "source_published_at": "2025-08-30T10:35:47.369660Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "coherence",
+        "path": "data/processed/m11-publication/coherence.tif",
+        "bytes": 216061,
+        "sha256": "7cfe22da217b928afd52657201dbaa390dc5a0c6726ef4dfe5c5968bc4df5eb2",
+        "units": "unitless original SLC correlation estimator",
+        "nodata": null,
+        "nodata_encoding": "NaN",
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "coherence.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": [
+        "2025-08-18T01:33:45.460000Z",
+        "2025-08-30T01:34:12.767000Z"
+      ],
+      "quality_fraction_scope": "SAR numerical support within derived ROI; not per-layer optical/measurement acceptance"
+    },
+    {
+      "id": "m11-unfiltered_wrapped_phase_radians",
+      "site_id": "altyntau-tsf",
+      "asset_id": "8c863b7ab147226f81046c4993ae34122ace80b53fc84841e1c627f4b84e5e9a",
+      "download_href": null,
+      "tile_template": null,
+      "units": "rad, diagnostic unfiltered wrapped phase",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": null,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": 1.0
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "85ab48ff-8ca0-4272-9b91-63ca2936738b",
+          "21f245b9-9cfe-4f40-8cf0-12179689cab9"
+        ],
+        "processing_run_id": "altyntau-summer",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": null,
+        "source_published_at": "2025-08-30T10:35:47.369660Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "unfiltered_wrapped_phase_radians",
+        "path": "data/processed/m11-publication/unfiltered_wrapped_phase_radians.tif",
+        "bytes": 471220,
+        "sha256": "8c863b7ab147226f81046c4993ae34122ace80b53fc84841e1c627f4b84e5e9a",
+        "units": "rad, diagnostic unfiltered wrapped phase",
+        "nodata": null,
+        "nodata_encoding": "NaN",
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "unfiltered_wrapped_phase_radians.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": [
+        "2025-08-18T01:33:45.460000Z",
+        "2025-08-30T01:34:12.767000Z"
+      ],
+      "quality_fraction_scope": "SAR numerical support within derived ROI; not per-layer optical/measurement acceptance"
+    },
+    {
+      "id": "m11-filter_phase_change_radians",
+      "site_id": "altyntau-tsf",
+      "asset_id": "f7cbff0c3189c89f7a7730ce382fb751a1b82f4cb2f6a1d2e7dadcf32bc6e536",
+      "download_href": null,
+      "tile_template": null,
+      "units": "rad principal filtered-minus-unfiltered phase, not displacement",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": null,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": 1.0
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "85ab48ff-8ca0-4272-9b91-63ca2936738b",
+          "21f245b9-9cfe-4f40-8cf0-12179689cab9"
+        ],
+        "processing_run_id": "altyntau-summer",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": null,
+        "source_published_at": "2025-08-30T10:35:47.369660Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "filter_phase_change_radians",
+        "path": "data/processed/m11-publication/filter_phase_change_radians.tif",
+        "bytes": 485614,
+        "sha256": "f7cbff0c3189c89f7a7730ce382fb751a1b82f4cb2f6a1d2e7dadcf32bc6e536",
+        "units": "rad principal filtered-minus-unfiltered phase, not displacement",
+        "nodata": null,
+        "nodata_encoding": "NaN",
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "filter_phase_change_radians.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": [
+        "2025-08-18T01:33:45.460000Z",
+        "2025-08-30T01:34:12.767000Z"
+      ],
+      "quality_fraction_scope": "SAR numerical support within derived ROI; not per-layer optical/measurement acceptance"
+    },
+    {
+      "id": "m11-sar_amplitude",
+      "site_id": "altyntau-tsf",
+      "asset_id": "a5989f2871a4511dddf2ad57b603a8c7a53d42e0dc2daa4acb3b62fd6932c174",
+      "download_href": null,
+      "tile_template": null,
+      "units": "uncalibrated ISCE correlation amplitude band",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": null,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": 1.0
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "85ab48ff-8ca0-4272-9b91-63ca2936738b",
+          "21f245b9-9cfe-4f40-8cf0-12179689cab9"
+        ],
+        "processing_run_id": "altyntau-summer",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": null,
+        "source_published_at": "2025-08-30T10:35:47.369660Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "sar_amplitude",
+        "path": "data/processed/m11-publication/sar_amplitude.tif",
+        "bytes": 213999,
+        "sha256": "a5989f2871a4511dddf2ad57b603a8c7a53d42e0dc2daa4acb3b62fd6932c174",
+        "units": "uncalibrated ISCE correlation amplitude band",
+        "nodata": null,
+        "nodata_encoding": "NaN",
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "sar_amplitude.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": [
+        "2025-08-18T01:33:45.460000Z",
+        "2025-08-30T01:34:12.767000Z"
+      ],
+      "quality_fraction_scope": "SAR numerical support within derived ROI; not per-layer optical/measurement acceptance"
+    },
+    {
+      "id": "m11-optical_scl",
+      "site_id": "altyntau-tsf",
+      "asset_id": "a788797c8dd0339567daba7d72ff2e90904101fa0465bd760ff711a185de91a2",
+      "download_href": null,
+      "tile_template": null,
+      "units": "Sentinel-2 scene classification",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": 0,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": 0.8807868613581858
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "2c20c7d7-547c-4358-baf8-1b32ce61dcd8"
+        ],
+        "processing_run_id": "m11-optical-grid",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": "2025-08-19T06:34:27.380000Z",
+        "source_published_at": "2025-08-19T09:11:08.661246Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "optical_scl",
+        "path": "data/processed/m11-publication/optical_scl.tif",
+        "bytes": 14215,
+        "sha256": "a788797c8dd0339567daba7d72ff2e90904101fa0465bd760ff711a185de91a2",
+        "units": "Sentinel-2 scene classification",
+        "nodata": 0,
+        "nodata_encoding": 0,
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "optical_scl.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": null,
+      "quality_fraction_scope": "Conservative optical clear support in ROI"
+    },
+    {
+      "id": "m11-optical_clear_mask",
+      "site_id": "altyntau-tsf",
+      "asset_id": "72eeea524d0288c797634c0e6232d19f9f8158ab7d464d2394302aac5174bfb4",
+      "download_href": null,
+      "tile_template": null,
+      "units": "1=all source SCL 4/5/6; eroded one native 20m cell then MIN aggregated; finite bands",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": null,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": 0.8807868613581858
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "2c20c7d7-547c-4358-baf8-1b32ce61dcd8"
+        ],
+        "processing_run_id": "m11-optical-grid",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": "2025-08-19T06:34:27.380000Z",
+        "source_published_at": "2025-08-19T09:11:08.661246Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "optical_clear_mask",
+        "path": "data/processed/m11-publication/optical_clear_mask.tif",
+        "bytes": 5225,
+        "sha256": "72eeea524d0288c797634c0e6232d19f9f8158ab7d464d2394302aac5174bfb4",
+        "units": "1=all source SCL 4/5/6; eroded one native 20m cell then MIN aggregated; finite bands",
+        "nodata": null,
+        "nodata_encoding": null,
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "optical_clear_mask.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": null,
+      "quality_fraction_scope": "Conservative optical clear support in ROI"
+    },
+    {
+      "id": "m11-true_color_reflectance",
+      "site_id": "altyntau-tsf",
+      "asset_id": "35cb66762946fb820da18636a7560a2d4e9c583db085bd128115e40145940485",
+      "download_href": null,
+      "tile_template": null,
+      "units": "BOA reflectance RGB",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": null,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": 0.8807868613581858
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "2c20c7d7-547c-4358-baf8-1b32ce61dcd8"
+        ],
+        "processing_run_id": "m11-optical-grid",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": "2025-08-19T06:34:27.380000Z",
+        "source_published_at": "2025-08-19T09:11:08.661246Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "true_color_reflectance",
+        "path": "data/processed/m11-publication/true_color_reflectance.tif",
+        "bytes": 1313046,
+        "sha256": "35cb66762946fb820da18636a7560a2d4e9c583db085bd128115e40145940485",
+        "units": "BOA reflectance RGB",
+        "nodata": null,
+        "nodata_encoding": "NaN",
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "true_color_reflectance.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": null,
+      "quality_fraction_scope": "Conservative optical clear support in ROI"
+    },
+    {
+      "id": "m11-ndwi",
+      "site_id": "altyntau-tsf",
+      "asset_id": "c7e4e7a4ed6c98d2e5b1085815440344fb666d8acb32f8594c372ff147708460",
+      "download_href": null,
+      "tile_template": null,
+      "units": "(green-nir)/(green+nir), not a validated water classification",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": null,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": 0.8807868613581858
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "2c20c7d7-547c-4358-baf8-1b32ce61dcd8"
+        ],
+        "processing_run_id": "m11-optical-grid",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": "2025-08-19T06:34:27.380000Z",
+        "source_published_at": "2025-08-19T09:11:08.661246Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "ndwi",
+        "path": "data/processed/m11-publication/ndwi.tif",
+        "bytes": 455253,
+        "sha256": "c7e4e7a4ed6c98d2e5b1085815440344fb666d8acb32f8594c372ff147708460",
+        "units": "(green-nir)/(green+nir), not a validated water classification",
+        "nodata": null,
+        "nodata_encoding": "NaN",
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "ndwi.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": null,
+      "quality_fraction_scope": "Conservative optical clear support in ROI"
+    },
+    {
+      "id": "m11-coherence_ge_0p4_mask",
+      "site_id": "altyntau-tsf",
+      "asset_id": "046de36ed4a35e4edec67716675d738eef22ff70484f23eafe885f32eae612c9",
+      "download_href": null,
+      "tile_template": null,
+      "units": "conditional coherence threshold; not measurement validity",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": null,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": 1.0
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "85ab48ff-8ca0-4272-9b91-63ca2936738b",
+          "21f245b9-9cfe-4f40-8cf0-12179689cab9"
+        ],
+        "processing_run_id": "altyntau-summer",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": null,
+        "source_published_at": "2025-08-30T10:35:47.369660Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "coherence_ge_0p4_mask",
+        "path": "data/processed/m11-publication/coherence_ge_0p4_mask.tif",
+        "bytes": 15766,
+        "sha256": "046de36ed4a35e4edec67716675d738eef22ff70484f23eafe885f32eae612c9",
+        "units": "conditional coherence threshold; not measurement validity",
+        "nodata": null,
+        "nodata_encoding": null,
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "coherence_ge_0p4_mask.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": [
+        "2025-08-18T01:33:45.460000Z",
+        "2025-08-30T01:34:12.767000Z"
+      ],
+      "quality_fraction_scope": "SAR numerical support within derived ROI; not per-layer optical/measurement acceptance"
+    },
+    {
+      "id": "m11-coherence_ge_0p6_mask",
+      "site_id": "altyntau-tsf",
+      "asset_id": "5cb80eeb18f1dbfc6ad45c1696408f0a9c70271b498ea5be542abf0c61a05021",
+      "download_href": null,
+      "tile_template": null,
+      "units": "conditional coherence threshold; not measurement validity",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": null,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": 1.0
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "85ab48ff-8ca0-4272-9b91-63ca2936738b",
+          "21f245b9-9cfe-4f40-8cf0-12179689cab9"
+        ],
+        "processing_run_id": "altyntau-summer",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": null,
+        "source_published_at": "2025-08-30T10:35:47.369660Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "coherence_ge_0p6_mask",
+        "path": "data/processed/m11-publication/coherence_ge_0p6_mask.tif",
+        "bytes": 8756,
+        "sha256": "5cb80eeb18f1dbfc6ad45c1696408f0a9c70271b498ea5be542abf0c61a05021",
+        "units": "conditional coherence threshold; not measurement validity",
+        "nodata": null,
+        "nodata_encoding": null,
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "coherence_ge_0p6_mask.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": [
+        "2025-08-18T01:33:45.460000Z",
+        "2025-08-30T01:34:12.767000Z"
+      ],
+      "quality_fraction_scope": "SAR numerical support within derived ROI; not per-layer optical/measurement acceptance"
+    },
+    {
+      "id": "m11-reference_candidate_mask",
+      "site_id": "altyntau-tsf",
+      "asset_id": "78a714474d85782ebe9af681c3e4583d74c0370db3a5b45535b128a1c1646c25",
+      "download_href": null,
+      "tile_template": null,
+      "units": "single-pair bare-surface candidates, stability unknown",
+      "crs": "EPSG:4326",
+      "resolution_m": null,
+      "nodata": null,
+      "quality": {
+        "status": "under_review",
+        "reason_codes": [
+          "EXPERIMENTAL",
+          "CONDITIONALLY_ACCEPTED",
+          "MEASUREMENT_QUALITY_UNVALIDATED"
+        ],
+        "valid_fraction": null
+      },
+      "provenance": {
+        "geometry_version": "derived-search-buffer-3km-m1; not authoritative TSF boundary",
+        "source_ids": [
+          "85ab48ff-8ca0-4272-9b91-63ca2936738b",
+          "21f245b9-9cfe-4f40-8cf0-12179689cab9",
+          "2c20c7d7-547c-4358-baf8-1b32ce61dcd8"
+        ],
+        "processing_run_id": "altyntau-summer",
+        "processing_version": "ISCE2 2.6.5; M1.1 investigation v1",
+        "dataset_version": "m11-0cd16ebeb4be2957",
+        "reference_frame_id": null,
+        "model_version": null,
+        "sensing_at": null,
+        "source_published_at": "2025-08-30T10:35:47.369660Z",
+        "processed_at": null,
+        "analysis_at": "2026-12-09T04:30:47.784776+00:00"
+      },
+      "local_asset": {
+        "id": "reference_candidate_mask",
+        "path": "data/processed/m11-publication/reference_candidate_mask.tif",
+        "bytes": 2754,
+        "sha256": "78a714474d85782ebe9af681c3e4583d74c0370db3a5b45535b128a1c1646c25",
+        "units": "single-pair bare-surface candidates, stability unknown",
+        "nodata": null,
+        "nodata_encoding": null,
+        "cog_layout": "COG",
+        "overviews": 2,
+        "overview_resampling": "NEAREST",
+        "grid_shape": [
+          304,
+          337
+        ]
+      },
+      "bundle_asset_href": "reference_candidate_mask.tif",
+      "experimental": true,
+      "review_status": "conditionally_accepted_research_only",
+      "shape": [
+        304,
+        337
+      ],
+      "geotransform": [
+        69.12229166666667,
+        0.00041666666666666664,
+        0.0,
+        53.452916666666674,
+        0.0,
+        -0.0002777777777777778
+      ],
+      "sensing_interval": [
+        "2025-08-18T01:33:45.460000Z",
+        "2025-08-30T01:34:12.767000Z"
+      ],
+      "quality_fraction_scope": "No validated measurement acceptance fraction"
+    }
+  ],
+  "next_cursor": null,
+  "experimental": true,
+  "review_status": "conditionally_accepted_research_only",
+  "deployment_status": "local_bundle_only; frontend server contract not available",
+  "acquisitions": [
+    {
+      "id": "85ab48ff-8ca0-4272-9b91-63ca2936738b",
+      "name": "S1C_IW_SLC__1SDV_20250818T013345_20250818T013412_003720_0076E6_8082.SAFE",
+      "sensor": "sentinel1",
+      "sensing_start": "2025-08-18T01:33:45.460000Z",
+      "sensing_stop": "2025-08-18T01:34:12.421000Z",
+      "published_at": "2025-08-18T09:37:53.572845Z",
+      "modified_at": "2026-09-07T14:01:43.165060Z",
+      "platform": "C",
+      "relative_orbit": 49,
+      "orbit_direction": "DESCENDING",
+      "absolute_orbit": 3720,
+      "datatake_id": 30438,
+      "polarisation": "VV&VH",
+      "operational_mode": "IW",
+      "product_type": "IW_SLC__1S",
+      "cloud_cover_scene_percent": null,
+      "size_bytes": 7766746028,
+      "online": true,
+      "checksum": [
+        {
+          "Value": "ec38bb7fb2d41baf85a001480195bf2e",
+          "Algorithm": "MD5",
+          "ChecksumDate": "2026-09-07T14:01:26.482413Z"
+        },
+        {
+          "Value": "cb2872fa99038489165988ce8a9f0e38b769b315ad6dae94f0bf57f248dbba44",
+          "Algorithm": "BLAKE3",
+          "ChecksumDate": "2026-09-07T14:01:41.569715Z"
+        }
+      ],
+      "s3_path": "/eodata/Sentinel-1/SAR/IW_SLC__1S/2025/08/18/S1C_IW_SLC__1SDV_20250818T013345_20250818T013412_003720_0076E6_8082.SAFE",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.792831,
+              52.606163
+            ],
+            [
+              72.354813,
+              54.214291
+            ],
+            [
+              68.471085,
+              54.618725
+            ],
+            [
+              68.056656,
+              53.006851
+            ],
+            [
+              71.792831,
+              52.606163
+            ]
+          ]
+        ]
+      },
+      "pass_key": "447b2377c9449c756dda9fcd057fb823b68935515e18f3f68744b58f20e9e726",
+      "source_revision_key": "6ff79d69b67f035cfbe385e4e831e080e523a2756740f94efaff990d9fc87253",
+      "site_id": "altyntau-tsf",
+      "first_seen_at": "2026-12-07T13:01:53.687337Z",
+      "query_sha256": "c941931be6adca7a2ecbb0914a3ac4ebbf582052b23ad1a8277a82e37f737fc1"
+    },
+    {
+      "id": "21f245b9-9cfe-4f40-8cf0-12179689cab9",
+      "name": "S1C_IW_SLC__1SDV_20250830T013345_20250830T013412_003895_007C24_0102.SAFE",
+      "sensor": "sentinel1",
+      "sensing_start": "2025-08-30T01:33:45.805000Z",
+      "sensing_stop": "2025-08-30T01:34:12.767000Z",
+      "published_at": "2025-08-30T10:35:47.369660Z",
+      "modified_at": "2026-09-07T15:42:23.004183Z",
+      "platform": "C",
+      "relative_orbit": 49,
+      "orbit_direction": "DESCENDING",
+      "absolute_orbit": 3895,
+      "datatake_id": 31780,
+      "polarisation": "VV&VH",
+      "operational_mode": "IW",
+      "product_type": "IW_SLC__1S",
+      "cloud_cover_scene_percent": null,
+      "size_bytes": 7766708697,
+      "online": true,
+      "checksum": [
+        {
+          "Value": "4e4e8ee49d65d2b73e3486b2f69365ce",
+          "Algorithm": "MD5",
+          "ChecksumDate": "2026-09-07T15:42:10.568764Z"
+        },
+        {
+          "Value": "2803d7c2014b0260f645fb322a88680dd6e836618b58fec8e35e204c1d82b184",
+          "Algorithm": "BLAKE3",
+          "ChecksumDate": "2026-09-07T15:42:22.678489Z"
+        }
+      ],
+      "s3_path": "/eodata/Sentinel-1/SAR/IW_SLC__1S/2025/08/30/S1C_IW_SLC__1SDV_20250830T013345_20250830T013412_003895_007C24_0102.SAFE",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.794464,
+              52.605808
+            ],
+            [
+              72.356552,
+              54.21405
+            ],
+            [
+              68.472755,
+              54.618553
+            ],
+            [
+              68.058228,
+              53.006565
+            ],
+            [
+              71.794464,
+              52.605808
+            ]
+          ]
+        ]
+      },
+      "pass_key": "308155ad6a5b9ba501779928dd31bf81837dfec6036108b921d656576087e9e8",
+      "source_revision_key": "09c1ab1f6ae9cad57ff82d1534266b9bd4977ae68b68dbe78198a8824ea4892c",
+      "site_id": "altyntau-tsf",
+      "first_seen_at": "2026-12-07T13:01:53.687337Z",
+      "query_sha256": "c941931be6adca7a2ecbb0914a3ac4ebbf582052b23ad1a8277a82e37f737fc1"
+    }
+  ],
+  "optical_source_metadata": "data/manifests/m11/optical-source.json",
+  "qc_metadata": "data/manifests/m11/scientific-qc.json",
+  "registration_metadata": "data/manifests/m11/registration-investigation.json",
+  "esd_metadata": "data/manifests/m11/esd-review.json",
+  "limitations": [
+    "Wrapped phase is not displacement; no safety inference",
+    "Derived search ROI is not an authoritative TSF boundary",
+    "Finite/geometric support does not establish measurement validity",
+    "Registration is conditionally assessed; no independent TOPS precision or ground truth",
+    "Single optical scene and SAR pair do not demonstrate stable reference surfaces",
+    "Primary SLC coherence and filtered phase-sigma correlation must not be substituted"
+  ],
+  "provenance_receipt": {
+    "code": {
+      "scripts/acquire_m11_optical.py": "269127e9d8506b2a99210e1730c23f6406854f207384aa21dd069a376d42b48a",
+      "scripts/assess_m11_esd.py": "ca85b27199e6920c5cf8bfd11b8fc7edf2d602afe7b223b06889a8405c4cd57b",
+      "scripts/build_m11_products.py": "65b2f7fdfd5cad27666d8d093a0bb18b7ede4009cfe0903db43186d5d1266a03",
+      "scripts/investigate_m11_registration.py": "653b879b69fbaf0f1223d9531b0f5ba9576625e8e4b1281a15edb128d5357e46",
+      "scripts/prepare_m11_comparisons.py": "8692ff1566328d8b0f7c4f72ac56175dcb3d7e106d227eccd986d62eb0468174",
+      "scripts/publish_m11_manifest.py": "b02af6b69bc624e8b0d3a242e9dfcfed7f1002daee278cf235e0c31a064dc615",
+      "scripts/validate_m11_artifacts.py": "754c7912bfde67269e828d8a40865e423a3f54f821553bc727a104733140a56d",
+      "scripts/validate_m11_cogs.py": "24d6c4ccea1ac79a5ded3bd2cca9fcc806505b5761b02c5a64dfcc99f6a01007",
+      "src/central_asia_geoai/quality.py": "5f9fcdb7dc86294ee0993d8ac2fa623b485d02c7949f332dfaa6dd66924769b1",
+      "docs/api/openapi.json": "24e60012c2397d8a12f791664e283a73a60228daba5c1701afa72276dc983892",
+      "tests/test_quality.py": "d555783c084a2d6f13e02d167b1e509ace3adba450ea463d7b1abf141598685f",
+      "pyproject.toml": "b0c0e9ceb7f874a69f1d0f09babfb97690ddda7cb20767c4ee68e683624dd5ef",
+      "requirements-m11-host.lock.txt": "caf56e84f984718c7c7da7dd99166eb1058ea4bc0602429a30bafef87ec23850"
+    },
+    "original_export_receipt_sha256": "1a2e307a67a49029e5a851464f25d5e9a16242db74c30d1d35cf9367e2570318",
+    "original_code_receipt_sha256": "235c6ffce6dc648aca4be2a12e55145a0ab923f74678cd65d63b9ac988a9f68c",
+    "environment_receipt_sha256": "a390cc2bc231f4e974fe5ad75db3e630eff1daf0bc2d2bda38972a5942acb4a8",
+    "qc_sha256": "018c47e81c441d08990e73727afe1420f6883b9d0efc8c6e5ac98a58c798c154",
+    "comparison_plan_sha256": "32aa094eb5d812a87e923e26b607857fe52731b2c9204e9ae1a5bdd309783d8a",
+    "optical_source_sha256": "55bd0a2a24bd690709f880fe0d044e0e19956caa155d13feb329ab871650b31e",
+    "investigation_sha256": "253ef3ed667bb5d327c2dc8848e0f963e7c705cf6cd82b367ddfd70526a282b5",
+    "esd_review_sha256": "cdec95f389a348d6a4afc276cfb3f2d0234ab253c34e3b77d21a18cd98b723fa"
+  },
+  "bundle_metadata": {
+    "scientific-qc.json": "scientific-qc.json",
+    "optical-source.json": "optical-source.json",
+    "esd-review.json": "esd-review.json",
+    "registration-investigation.json": "registration-investigation.json",
+    "comparison-plan.json": "comparison-plan.json",
+    "resource-estimates.json": "resource-estimates.json",
+    "reference-candidates.geojson": "reference-candidates.geojson"
+  },
+  "processing_lineage": {
+    "pilot-environment.json": {
+      "bundle_href": "pilot-environment.json",
+      "sha256": "a390cc2bc231f4e974fe5ad75db3e630eff1daf0bc2d2bda38972a5942acb4a8"
+    },
+    "pilot-code-receipt.json": {
+      "bundle_href": "pilot-code-receipt.json",
+      "sha256": "235c6ffce6dc648aca4be2a12e55145a0ab923f74678cd65d63b9ac988a9f68c"
+    },
+    "pilot-coregistration-qc.json": {
+      "bundle_href": "pilot-coregistration-qc.json",
+      "sha256": "ac3f0327f68a897a56ad0033ffaf0ef1328758bf196df93865c93cb5c168253e"
+    },
+    "pilot-auxiliary.json": {
+      "bundle_href": "pilot-auxiliary.json",
+      "sha256": "5aa5cdac6beb084006290e2cb598fd3edea951f383774b19e85cb8162b3cfdf3"
+    },
+    "pilot-resource-summary.json": {
+      "bundle_href": "pilot-resource-summary.json",
+      "sha256": "1523581a6e83acd15ccd6af6d99d774702da8593869dbc05b3e0289fda3c1b32"
+    },
+    "pilot-topsApp.xml": {
+      "bundle_href": "pilot-topsApp.xml",
+      "sha256": "1bd45016471db029e75ba92adeac6aa9aa5a1dd51609f7f0709c04106bd6fda1"
+    }
+  }
+}

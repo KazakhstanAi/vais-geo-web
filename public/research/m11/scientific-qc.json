@@ -1,0 +1,465 @@
+{
+  "status": "experimental_conditionally_accepted",
+  "created_at": "2026-12-09T04:30:47.784776+00:00",
+  "shape": [
+    304,
+    337
+  ],
+  "crs": "EPSG:4326",
+  "geotransform": [
+    69.12229166666667,
+    0.00041666666666666664,
+    0.0,
+    53.452916666666674,
+    0.0,
+    -0.0002777777777777778
+  ],
+  "roi_cells": 32941,
+  "geometry_covered_roi_cells": 32941,
+  "finite_roi_cells": 32941,
+  "guarded_valid_roi_cells": 32941,
+  "original_all_grid_valid": true,
+  "optical_clear_roi_cells": 29014,
+  "optical_scl_roi_counts": {
+    "2": 6,
+    "4": 9283,
+    "5": 15713,
+    "6": 6077,
+    "7": 1862
+  },
+  "threshold_sensitivity": [
+    {
+      "threshold": 0.2,
+      "qualified_cells": 32907,
+      "fraction_of_valid": 0.9989678516134908,
+      "fraction_of_roi": 0.9989678516134908
+    },
+    {
+      "threshold": 0.3,
+      "qualified_cells": 29806,
+      "fraction_of_valid": 0.9048298473027534,
+      "fraction_of_roi": 0.9048298473027534
+    },
+    {
+      "threshold": 0.4,
+      "qualified_cells": 20132,
+      "fraction_of_valid": 0.6111532740353967,
+      "fraction_of_roi": 0.6111532740353967
+    },
+    {
+      "threshold": 0.5,
+      "qualified_cells": 9979,
+      "fraction_of_valid": 0.30293555144045414,
+      "fraction_of_roi": 0.30293555144045414
+    },
+    {
+      "threshold": 0.6,
+      "qualified_cells": 3347,
+      "fraction_of_valid": 0.10160590146018639,
+      "fraction_of_roi": 0.10160590146018639
+    },
+    {
+      "threshold": 0.7,
+      "qualified_cells": 1047,
+      "fraction_of_valid": 0.03178409884338666,
+      "fraction_of_roi": 0.03178409884338666
+    },
+    {
+      "threshold": 0.8,
+      "qualified_cells": 227,
+      "fraction_of_valid": 0.006891108345223278,
+      "fraction_of_roi": 0.006891108345223278
+    }
+  ],
+  "filter_phase_sensitivity": [
+    {
+      "coherence_threshold": 0.4,
+      "cells": 20132,
+      "median_absolute_principal_phase_change_rad": 0.18674510717391968,
+      "p95_absolute_principal_phase_change_rad": 0.8340545535087586
+    },
+    {
+      "coherence_threshold": 0.6,
+      "cells": 3347,
+      "median_absolute_principal_phase_change_rad": 0.11424899101257324,
+      "p95_absolute_principal_phase_change_rad": 0.5371709108352661
+    }
+  ],
+  "phase_circular_neighbor_diagnostics": [
+    {
+      "direction": "east",
+      "neighbor_count": 18158,
+      "circular_mean_rad_per_grid_cell": 0.0020351551938802004,
+      "principal_difference_quantiles_rad": {
+        "p05": -0.16438462510704993,
+        "p50": 0.001474618911743164,
+        "p95": 0.17011510059237456
+      },
+      "resultant_length": 0.9726609587669373
+    },
+    {
+      "direction": "south",
+      "neighbor_count": 17785,
+      "circular_mean_rad_per_grid_cell": 0.0003865004109684378,
+      "principal_difference_quantiles_rad": {
+        "p05": -0.17975492179393768,
+        "p50": -0.00102996826171875,
+        "p95": 0.19078382253646836
+      },
+      "resultant_length": 0.9734352827072144
+    }
+  ],
+  "optical_class_coherence_comparison": [
+    {
+      "scl_class": 2,
+      "cells": 6,
+      "median_primary_coherence": 0.5100696682929993,
+      "fraction_coherence_ge_0p6": 0.0
+    },
+    {
+      "scl_class": 4,
+      "cells": 9283,
+      "median_primary_coherence": 0.4355311095714569,
+      "fraction_coherence_ge_0p6": 0.024022406549606808
+    },
+    {
+      "scl_class": 5,
+      "cells": 15713,
+      "median_primary_coherence": 0.48638877272605896,
+      "fraction_coherence_ge_0p6": 0.1720868071023993
+    },
+    {
+      "scl_class": 6,
+      "cells": 6077,
+      "median_primary_coherence": 0.3236028552055359,
+      "fraction_coherence_ge_0p6": 0.006582195162086556
+    },
+    {
+      "scl_class": 7,
+      "cells": 1862,
+      "median_primary_coherence": 0.4519073963165283,
+      "fraction_coherence_ge_0p6": 0.20408163265306123
+    }
+  ],
+  "water_edge_association": {
+    "definition": "Non-water clear ROI pixels within two grid cells (Manhattan dilation) of SCL water edge; optical association only",
+    "near_water_edge_cells": 1023,
+    "near_water_edge_median_coherence": 0.4077042043209076,
+    "near_water_edge_fraction_ge_0p6": 0.12121212121212122
+  },
+  "reference_candidates_count": 3,
+  "assets": [
+    {
+      "id": "geometric_coverage_mask",
+      "path": "data/processed/m11-publication/geometric_coverage_mask.tif",
+      "bytes": 2258,
+      "sha256": "5344b4db52691132ddfab50a207c199687f062a2bb958d153083da0bf160b57d",
+      "units": "binary common source geometry",
+      "nodata": null,
+      "nodata_encoding": null,
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "finite_data_mask",
+      "path": "data/processed/m11-publication/finite_data_mask.tif",
+      "bytes": 2262,
+      "sha256": "1867af9693a0b5cf2f66c8b65f03e6d5caa1ace1a14dbf26a4b67b3fed008596",
+      "units": "binary original numerical validity",
+      "nodata": null,
+      "nodata_encoding": null,
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "valid_mask",
+      "path": "data/processed/m11-publication/valid_mask.tif",
+      "bytes": 2534,
+      "sha256": "06342fe25a644fc8ac5ee08ef5f80f1bdd4d81ed2000a64f3a98811403364b1e",
+      "units": "binary geometry and finite data with 2-cell edge guard",
+      "nodata": null,
+      "nodata_encoding": null,
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "analysis_roi_mask",
+      "path": "data/processed/m11-publication/analysis_roi_mask.tif",
+      "bytes": 3002,
+      "sha256": "0a5e8a6c79a9cc40c0e3bc3b3ca7c08c7a008b4a0f1e3fcfb8632cc04dc23274",
+      "units": "binary derived search ROI",
+      "nodata": null,
+      "nodata_encoding": null,
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "measurement_quality_mask",
+      "path": "data/processed/m11-publication/measurement_quality_mask.tif",
+      "bytes": 2316,
+      "sha256": "bd7dbbaa8e445fe4abe7bead98c2331b8b1c34b666e5479e14270dc3200f7092",
+      "units": "255=unassessed, never a measurement acceptance mask",
+      "nodata": 255,
+      "nodata_encoding": 255,
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "registration_assessment_points",
+      "path": "data/processed/m11-publication/registration_assessment_points.tif",
+      "bytes": 2151,
+      "sha256": "5b5197605ffe1ef7693b736888c56f46beffa8b8932cf5dc85ec78f421292612",
+      "units": "0=unassessed;1=original NCC qualified;2=inconclusive",
+      "nodata": 0,
+      "nodata_encoding": 0,
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "filtered_interferogram_complex",
+      "path": "data/processed/m11-publication/filtered_interferogram_complex.tif",
+      "bytes": 982507,
+      "sha256": "40b22b2d75f01d1267dcbf52c798e03f6a1b9ef775a7ae71523e04105460c3d5",
+      "units": "arbitrary complex units",
+      "nodata": null,
+      "nodata_encoding": "NaN",
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "wrapped_phase_radians",
+      "path": "data/processed/m11-publication/wrapped_phase_radians.tif",
+      "bytes": 457102,
+      "sha256": "3b2943b207d7fa713f740921d92295ae2c44bf7177dcd2ac69483afab0d81c19",
+      "units": "rad",
+      "nodata": null,
+      "nodata_encoding": "NaN",
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "coherence",
+      "path": "data/processed/m11-publication/coherence.tif",
+      "bytes": 216061,
+      "sha256": "7cfe22da217b928afd52657201dbaa390dc5a0c6726ef4dfe5c5968bc4df5eb2",
+      "units": "unitless original SLC correlation estimator",
+      "nodata": null,
+      "nodata_encoding": "NaN",
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "unfiltered_wrapped_phase_radians",
+      "path": "data/processed/m11-publication/unfiltered_wrapped_phase_radians.tif",
+      "bytes": 471220,
+      "sha256": "8c863b7ab147226f81046c4993ae34122ace80b53fc84841e1c627f4b84e5e9a",
+      "units": "rad, diagnostic unfiltered wrapped phase",
+      "nodata": null,
+      "nodata_encoding": "NaN",
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "filter_phase_change_radians",
+      "path": "data/processed/m11-publication/filter_phase_change_radians.tif",
+      "bytes": 485614,
+      "sha256": "f7cbff0c3189c89f7a7730ce382fb751a1b82f4cb2f6a1d2e7dadcf32bc6e536",
+      "units": "rad principal filtered-minus-unfiltered phase, not displacement",
+      "nodata": null,
+      "nodata_encoding": "NaN",
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "sar_amplitude",
+      "path": "data/processed/m11-publication/sar_amplitude.tif",
+      "bytes": 213999,
+      "sha256": "a5989f2871a4511dddf2ad57b603a8c7a53d42e0dc2daa4acb3b62fd6932c174",
+      "units": "uncalibrated ISCE correlation amplitude band",
+      "nodata": null,
+      "nodata_encoding": "NaN",
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "optical_scl",
+      "path": "data/processed/m11-publication/optical_scl.tif",
+      "bytes": 14215,
+      "sha256": "a788797c8dd0339567daba7d72ff2e90904101fa0465bd760ff711a185de91a2",
+      "units": "Sentinel-2 scene classification",
+      "nodata": 0,
+      "nodata_encoding": 0,
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "optical_clear_mask",
+      "path": "data/processed/m11-publication/optical_clear_mask.tif",
+      "bytes": 5225,
+      "sha256": "72eeea524d0288c797634c0e6232d19f9f8158ab7d464d2394302aac5174bfb4",
+      "units": "1=all source SCL 4/5/6; eroded one native 20m cell then MIN aggregated; finite bands",
+      "nodata": null,
+      "nodata_encoding": null,
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "true_color_reflectance",
+      "path": "data/processed/m11-publication/true_color_reflectance.tif",
+      "bytes": 1313046,
+      "sha256": "35cb66762946fb820da18636a7560a2d4e9c583db085bd128115e40145940485",
+      "units": "BOA reflectance RGB",
+      "nodata": null,
+      "nodata_encoding": "NaN",
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "ndwi",
+      "path": "data/processed/m11-publication/ndwi.tif",
+      "bytes": 455253,
+      "sha256": "c7e4e7a4ed6c98d2e5b1085815440344fb666d8acb32f8594c372ff147708460",
+      "units": "(green-nir)/(green+nir), not a validated water classification",
+      "nodata": null,
+      "nodata_encoding": "NaN",
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "coherence_ge_0p4_mask",
+      "path": "data/processed/m11-publication/coherence_ge_0p4_mask.tif",
+      "bytes": 15766,
+      "sha256": "046de36ed4a35e4edec67716675d738eef22ff70484f23eafe885f32eae612c9",
+      "units": "conditional coherence threshold; not measurement validity",
+      "nodata": null,
+      "nodata_encoding": null,
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "coherence_ge_0p6_mask",
+      "path": "data/processed/m11-publication/coherence_ge_0p6_mask.tif",
+      "bytes": 8756,
+      "sha256": "5cb80eeb18f1dbfc6ad45c1696408f0a9c70271b498ea5be542abf0c61a05021",
+      "units": "conditional coherence threshold; not measurement validity",
+      "nodata": null,
+      "nodata_encoding": null,
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    },
+    {
+      "id": "reference_candidate_mask",
+      "path": "data/processed/m11-publication/reference_candidate_mask.tif",
+      "bytes": 2754,
+      "sha256": "78a714474d85782ebe9af681c3e4583d74c0370db3a5b45535b128a1c1646c25",
+      "units": "single-pair bare-surface candidates, stability unknown",
+      "nodata": null,
+      "nodata_encoding": null,
+      "cog_layout": "COG",
+      "overviews": 2,
+      "overview_resampling": "NEAREST",
+      "grid_shape": [
+        304,
+        337
+      ]
+    }
+  ],
+  "masks_limitations": [
+    "Finite valid pixels do not establish phase measurement quality",
+    "Geometric mask derives from common burst rectangles projected through DEM/topography",
+    "Two-cell guard is a conservative edge sensitivity check, not a complete interpolation error model",
+    "Terrain layover/shadow, atmosphere and independent post-correction ESD remain unvalidated",
+    "Registration point map classifies diagnostic points only; no spatial interpolation of confidence",
+    "Optical SCL is uncertain; cloud edges and thin clouds may remain; optical is not simultaneous with SAR"
+  ]
+}

@@ -11,7 +11,7 @@ import {
   PanelRightOpen,
   X,
 } from "lucide-react";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router";
 import { getApi } from "../api/client";
 import type { InspectResult } from "../api/adapter";
@@ -38,6 +38,10 @@ import { effectiveStatus, STATUS_PRIORITY } from "../lib/status";
 import { Legend } from "../map/Legend";
 import { exportMapPng, MapView, RASTER_ORDER, type LayerUiState } from "../map/MapView";
 import { usePrefs } from "../state/prefs";
+import { ModeSwitch } from "./ModeSwitch";
+
+// Research mode is a separate chunk (geotiff decoder); demo mode never loads it.
+const ResearchExplorer = lazy(() => import("./ResearchExplorer"));
 
 const DEFAULT_LAYERS = "insar.los_velocity@85,aoi.boundary,anomaly.flags";
 const GROUP_ORDER: LayerDescriptor["group"][] = ["sentinel1", "sentinel2", "analysis", "vectors"];
@@ -64,6 +68,17 @@ export function siteCenter(s: SiteSummary | undefined | null): [number, number] 
 }
 
 export default function Explorer() {
+  const [params] = useSearchParams();
+  if (params.get("mode") === "research")
+    return (
+      <Suspense fallback={<Loading />}>
+        <ResearchExplorer />
+      </Suspense>
+    );
+  return <DemoExplorer />;
+}
+
+function DemoExplorer() {
   const t = useT();
   const f = useFormat();
   const name = useLocalized();
@@ -239,6 +254,9 @@ export default function Explorer() {
             <PanelLeftClose size={16} />
           </button>
         </div>
+        <section className="ex-section">
+          <ModeSwitch mode="demo" />
+        </section>
         <section className="ex-section">
           <h3>{t.explorer.objects}</h3>
           <input

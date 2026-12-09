@@ -179,7 +179,7 @@ export type LegendSpec =
   | { type: "rgb"; bands: string[] }
   | { type: "vector"; style: "aoi" | "flags" };
 
-export type ColormapId = "vik" | "roma" | "batlow" | "blues" | "greens" | "greys" | "oranges";
+export type ColormapId = "vik" | "roma" | "batlow" | "blues" | "greens" | "greys" | "oranges" | "phase";
 
 export type LayerRender =
   | { type: "raster"; tiles: string; tile_size: 256 | 512; bounds: [number, number, number, number] }

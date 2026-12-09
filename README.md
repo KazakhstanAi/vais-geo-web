@@ -4,6 +4,8 @@ Satellite monitoring and geospatial intelligence workspace by VAIS Labs. Target 
 
 **Status:** M1 foundation and frontend demonstrator. The application runs in **demonstration mode** on clearly labelled synthetic data. It does not depend on the unfinished VAIS GeoAI Engine: the UI talks to a typed adapter interface, implemented in-process by a demo adapter today and by same-origin `/api/v1` later.
 
+**v0.2-alpha:** the Explorer adds a separate **Experimental Research mode** (`/app/explorer?mode=research`). It shows the real M1.1 research products for Altyntau: one Sentinel-1 pair, wrapped phase in radians, primary SLC coherence, SAR amplitude, Sentinel-2 RGB and NDWI, and quality masks. They are conditionally accepted for research and under review; measurement quality is unassessed and no displacement, velocity or anomaly result is shown. The bundle is served as checksum-verified static COGs; see [Research data delivery](docs/RESEARCH_DATA_DELIVERY.md). To update it, run `node scripts/sync-research-bundle.mjs <central-asia-geoai root>`.
+
 > Not a safety assessment, failure forecast or emergency warning system. See [Data visualisation rules](docs/DATA_VISUALIZATION_RULES.md).
 
 ## Quick start
@@ -62,6 +64,8 @@ src/
                 queries.ts (TanStack Query), mock/ (synthetic scenarios, fields, generator, demo adapter)
   pages/        Landing, Overview, Explorer, SiteDetail, Deformation, Optical, Review, Research,
                 Acquisitions, Processing, Reports, Settings
+  research/     experimental M1.1 products: manifest schemas, layer registry, grid maths, COG decoding
+                (no imports from the demo adapter; enforced by tests/research.test.ts)
   map/          MapView (MapLibre), Legend, synthetic raster renderer
   charts/       ECharts wrapper and time-series chart (gaps, ±1σ, windows, DEMO watermark)
   components/   shell, status/freshness/quality/provenance components, timeline, access gate
@@ -73,4 +77,4 @@ tests/          Vitest suites       e2e/   Playwright suites       docs/   plan 
 
 ## Documentation
 
-Screenshots of every page and feature: [docs/screenshots](docs/screenshots/README.md). Planning package: [docs/](docs/) — start with [Discovery](docs/DISCOVERY.md) and [Implementation notes](docs/IMPLEMENTATION_NOTES.md) (decisions, deviations, tests, infrastructure requirements, blockers).
+Screenshots of every page and feature: [docs/screenshots](docs/screenshots/README.md); Experimental Research mode: [docs/screenshots/v0.2-research](docs/screenshots/v0.2-research/README.md). Planning package: [docs/](docs/) — start with [Discovery](docs/DISCOVERY.md) and [Implementation notes](docs/IMPLEMENTATION_NOTES.md) (decisions, deviations, tests, infrastructure requirements, blockers).

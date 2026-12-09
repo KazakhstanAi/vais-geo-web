@@ -15,6 +15,21 @@ const STOPS: Record<ColormapId, string[]> = {
   greens: ["#f5f8ec", "#d0e4b4", "#9ac57e", "#5a9a52", "#2a6b3a", "#0f3d24"],
   greys: ["#111111", "#555555", "#999999", "#dddddd"],
   oranges: ["#fbf1e6", "#f4cfa8", "#e79b62", "#c9642d", "#8f3a14"],
+  // Cyclic (first stop = last stop) for wrapped phase in radians: -π and +π share one colour.
+  // Hand-sampled approximation of a twilight-type cyclic map; 0 rad is the dark midpoint.
+  phase: [
+    "#e2d9e2",
+    "#a6bbcf",
+    "#6a8bc1",
+    "#5b54a6",
+    "#3f1f5c",
+    "#2f1436",
+    "#5e1f47",
+    "#8e3248",
+    "#b55e4c",
+    "#cf9a85",
+    "#e2d9e2",
+  ],
 };
 
 function hex(h: string): RGB {
